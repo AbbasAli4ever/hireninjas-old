@@ -1,0 +1,97 @@
+import Image from "next/image";
+import { Button } from "@/components/ui/button";
+import { Separator } from "@/components/ui/separator";
+
+const navigationLinks = [
+  { label: "About" },
+  { label: "Why Us" },
+  { label: "Our Service" },
+  { label: "Support" },
+];
+
+const contactInfo = [
+  {
+    icon: "/phone.svg",
+    text: "+44 7445 320131",
+    alt: "Phone",
+  },
+  {
+    icon: "/icon.svg",
+    text: "hello@hireninjas.com",
+    alt: "Email",
+  },
+];
+
+const socialLinks = [
+  { src: "/link.svg", alt: "Social Link 1" },
+  { src: "/link-1.svg", alt: "Social Link 2" },
+];
+
+export const FAQSection = (): JSX.Element => {
+  return (
+    <footer className="relative w-full bg-style rounded-[30px] overflow-hidden py-12 px-8">
+      <div className="flex flex-col max-w-[1120px] mx-auto items-center gap-[22px]">
+        <Image className="w-[122px] h-12" alt="Company Logo" src="/image-2.png" width={122} height={48} />
+
+        <div className="flex flex-col items-center gap-6">
+          <nav className="flex items-center gap-10">
+            {navigationLinks.map((link, index) => (
+              <Button
+                key={index}
+                variant="ghost"
+                className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-[22px] tracking-[0] leading-[30px] whitespace-nowrap hover:bg-transparent hover:text-white/80 p-0 h-auto"
+              >
+                {link.label}
+              </Button>
+            ))}
+          </nav>
+
+          <div className="flex items-center gap-4 h-10">
+            {contactInfo.map((contact, index) => (
+              <div key={index} className="inline-flex items-center gap-2">
+                <Image className="w-5 h-5" alt={contact.alt} src={contact.icon} width={20} height={20} />
+                <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-base tracking-[0] leading-4 whitespace-nowrap">
+                  {contact.text}
+                </span>
+              </div>
+            ))}
+
+            {socialLinks.map((social, index) => (
+              <Button
+                key={index}
+                variant="ghost"
+                size="icon"
+                className="w-10 h-10 p-0 hover:bg-transparent"
+              >
+                <Image className="w-10 h-10" alt={social.alt} src={social.src} width={40} height={40} />
+              </Button>
+            ))}
+          </div>
+        </div>
+
+        <div className="flex flex-col items-start gap-[33px] w-full">
+          <Separator className="w-full bg-white/20" />
+
+          <div className="flex items-center justify-between w-full">
+            <p className="[font-family:'Satoshi-Regular',Helvetica] font-normal text-white text-sm tracking-[0] leading-[26px] whitespace-nowrap">
+              © Copyright 2022, All Rights Reserved
+            </p>
+
+            <p className="[font-family:'Satoshi-Regular',Helvetica] font-normal text-white text-sm text-right tracking-[0] leading-[26px] whitespace-nowrap">
+              Privacy Policy&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+              Terms &amp; Conditions
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <Image
+        className="absolute left-1/2 -translate-x-1/2 bottom-0 w-full max-w-[1374px] h-auto"
+        alt="Decorative footer pills"
+        src="/650aacaf7a4c369432c24135-footer-img-pills-svg.svg"
+        width={1374}
+        height={200}
+      />
+    </footer>
+  );
+};
