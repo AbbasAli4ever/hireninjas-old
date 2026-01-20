@@ -14,6 +14,7 @@ import { StatisticsSection } from "./sections/StatisticsSection";
 import { TestimonialsSection } from "./sections/TestimonialsSection";
 import { WhyChooseUsSection } from "./sections/WhyChooseUsSection";
 import { NavBarSection } from "./sections/NavBarSection/NavBarSection";
+import { HeroSection } from "./sections/HeroSection/HeroSection";
 
 // const roleBadges = [
 //   {
@@ -354,8 +355,11 @@ export const Design = (): JSX.Element => {
     //   <div className="absolute top-[888px] right-0 w-[139px] h-[134px] rotate-180 bg-[linear-gradient(90deg,rgba(254,253,254,1)_20%,rgba(255,255,255,0)_100%)] pointer-events-none" />
     // */}
     // </div>
-    <div className="bg-[#F4F2FA] w-full min-h-screen relative">
+    <div className="bg-white w-full min-h-screen relative">
       <NavBarSection />
+      <HeroSection />
+      <HowItWorksSection />
+      
     </div>
   );
 };

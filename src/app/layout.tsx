@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import "../../tailwind.css";
+import "../app/global.css";
 
 export const metadata: Metadata = {
   title: "Hireninjas - The Global Hiring Partner",

@@ -67,6 +67,7 @@ module.exports = {
           '"Noto Color Emoji"',
         ],
         satoshi: ['Satoshi', 'sans-serif'],
+        dela: ['"Dela Gothic One"', 'sans-serif'],
       },
       borderRadius: {
         lg: "var(--radius)",
