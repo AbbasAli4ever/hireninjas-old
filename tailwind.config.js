@@ -66,6 +66,7 @@ module.exports = {
           '"Segoe UI Symbol"',
           '"Noto Color Emoji"',
         ],
+        satoshi: ['Satoshi', 'sans-serif'],
       },
       borderRadius: {
         lg: "var(--radius)",
