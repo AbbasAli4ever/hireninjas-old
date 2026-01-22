@@ -52,11 +52,11 @@ const industries = [
   },
 ];
 
-export const StatisticsSection = (): JSX.Element => {
+export const StatisticsSection = () => {
   return (
     <section className="relative w-full bg-[#fffafb] py-24 overflow-hidden">
       <div className="container mx-auto px-4 max-w-[1121px]">
-        <div className="flex flex-col items-center justify-center gap-4 mb-12">
+        <div className="flex flex-col items-start justify-center gap-4 mb-12">
           <h2 className="text-center [font-family:'Dela_Gothic_One',Helvetica] font-normal text-style text-[40px] tracking-[-0.40px] leading-[44px]">
             Industries We Serve
           </h2>

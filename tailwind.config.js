@@ -83,10 +83,21 @@ module.exports = {
           from: { height: "var(--radix-accordion-content-height)" },
           to: { height: "0" },
         },
+        marqueeVertical: {
+          "0%": { transform: "translateY(0%)" },
+          "100%": { transform: "translateY(-50%)" },
+        },
+        scroll: {
+          "0%": { transform: "translateX(0)" },
+          "100%": { transform: "translateX(-50%)" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        'marquee-vertical': 'marqueeVertical 8s linear infinite',
+        "scroll": 'scroll 40s linear infinite',
+        "scroll-reverse": 'scroll 40s linear infinite reverse',
       },
     },
     container: { center: true, padding: "2rem", screens: { "2xl": "1400px" } },

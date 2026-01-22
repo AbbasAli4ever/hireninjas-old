@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { CalendarIcon } from "lucide-react";
+import { CalendarIcon, PhoneIcon } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -46,9 +46,9 @@ const chatMessages = [
   },
 ];
 
-export const FeaturesHighlightSection = (): JSX.Element => {
+export const FeaturesHighlightSection = () => {
   return (
-    <section className="flex flex-col w-full items-center pt-[100px] pb-2.5 px-0 relative bg-white">
+    <section className="flex flex-col max-w-[1540px] mx-auto items-center pt-[100px] pb-2.5 px-0 relative bg-white">
       <div className="flex-col items-start gap-4 px-40 py-0 self-stretch w-full flex-[0_0_auto] flex relative">
         <h2 className="relative self-stretch mt-[-1.00px] [font-family:'Dela_Gothic_One',Helvetica] font-normal text-style text-[40px] tracking-[-0.40px] leading-[44px]">
           What We Do
@@ -69,12 +69,12 @@ export const FeaturesHighlightSection = (): JSX.Element => {
             defaultValue="global-talent"
             className="w-full max-w-[1120px] mx-auto"
           >
-            <TabsList className="flex w-full items-center p-2 bg-[#f2f2f2] rounded-[555px] shadow-[0px_0px_1px_#001d5717,0px_0px_1px_#001d570d,0px_0px_1px_#001d5703,0px_0px_1px_transparent]">
+            <TabsList className="flex w-full items-center px-[8px] py-[25px] bg-[#f2f2f2] rounded-[555px] shadow-[0px_0px_1px_#001d5717,0px_0px_1px_#001d570d,0px_0px_1px_#001d5703,0px_0px_1px_transparent]">
               <TabsTrigger
                 value="global-talent"
-                className="flex h-[42px] items-center justify-center gap-2 px-6 flex-1 bg-[#ffffff99] rounded-[555px] overflow-hidden border-2 border-solid border-white backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] data-[state=active]:bg-[#ffffff99] data-[state=active]:text-[#bf344e] data-[state=inactive]:bg-transparent"
+                className="flex h-[42px] items-center py-[10px] justify-center gap-2 px-[24px] flex-1 bg-[#ffffff99] rounded-[555px] overflow-hidden border-2 border-solid border-white backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] data-[state=active]:bg-[#ffffff99] data-[state=active]:text-[#bf344e] data-[state=inactive]:bg-transparent"
               >
-                <span className="[font-family:'Satoshi-Medium',Helvetica] font-medium text-sm tracking-[0] leading-5 whitespace-nowrap">
+                <span className="font-satoshi font-medium text-sm tracking-[0] leading-5 whitespace-nowrap">
                   Global Talent Acquisition
                 </span>
               </TabsTrigger>
@@ -83,7 +83,7 @@ export const FeaturesHighlightSection = (): JSX.Element => {
                 value="hire-pay"
                 className="flex items-center justify-center gap-2.5 px-5 py-4 flex-1 rounded-[5555px] data-[state=active]:bg-[#ffffff99] data-[state=active]:text-[#bf344e] data-[state=inactive]:bg-transparent"
               >
-                <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-style text-sm tracking-[0] leading-5 whitespace-nowrap">
+                <span className="font-satoshi font-bold text-style text-sm tracking-[0] leading-5 whitespace-nowrap">
                   Hire & Pay, Without Local Entities
                 </span>
               </TabsTrigger>
@@ -142,19 +142,19 @@ export const FeaturesHighlightSection = (): JSX.Element => {
                     ))}
                   </div>
 
-                  <div className="inline-flex items-center gap-2">
-                    <Button className="h-12 px-[26px] py-3.5 bg-[#bf344e] rounded-lg hover:bg-[#a02d42]">
+                  <div className="flex w-full lg:w-auto lg:flex-row flex-col gap-3">
+                    <Button className="h-12 px-[26px] py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg ">
                       <CalendarIcon className="w-5 h-5" />
                       <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-base tracking-[-0.32px] leading-4 whitespace-nowrap">
                         Hire Talent Now
                       </span>
                     </Button>
-
+                  
                     <Button
                       variant="outline"
-                      className="h-12 px-[26px] py-3.5 border-black rounded-lg border-2 hover:bg-gray-50"
-                    >
-                      <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-black text-base tracking-[-0.32px] leading-4 whitespace-nowrap">
+                      className="group h-12 px-[26px] py-3.5 border-[#170206] border-2 rounded-lg hover:bg-[#170206]">
+                      {/* <PhoneIcon className="w-5 h-5" /> */}
+                      <span className="font-satoshi font-bold text-black text-base tracking-[-0.32px] leading-4 whitespace-nowrap group-hover:text-white transition-colors">
                         Hire Remote Teams
                       </span>
                     </Button>

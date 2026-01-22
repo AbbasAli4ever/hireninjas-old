@@ -1,97 +1,84 @@
-import Image from "next/image";
-import { Button } from "@/components/ui/button";
-import { Separator } from "@/components/ui/separator";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
-const navigationLinks = [
-  { label: "About" },
-  { label: "Why Us" },
-  { label: "Our Service" },
-  { label: "Support" },
-];
-
-const contactInfo = [
+const faqData = [
   {
-    icon: "/phone.svg",
-    text: "+44 7445 320131",
-    alt: "Phone",
+    id: "item-1",
+    question: "What is HireNinja?",
+    answer:
+      "HireNinja is a global hiring and workforce management partner that helps companies hire top 1% talent worldwide, fast, compliant, and without the complexity of traditional recruitment or setting up local entities.",
   },
   {
-    icon: "/icon.svg",
-    text: "hello@hireninjas.com",
-    alt: "Email",
+    id: "item-2",
+    question: "How fast can I hire through HireNinja?",
+    answer: "",
+  },
+  {
+    id: "item-3",
+    question: "What makes HireNinja's talent different?",
+    answer: "",
+  },
+  {
+    id: "item-4",
+    question: "Can I hire internationally without opening a local entity?",
+    answer: "",
+  },
+  {
+    id: "item-5",
+    question: "What roles does HireNinja specialize in?",
+    answer: "",
+  },
+  {
+    id: "item-6",
+    question: "How does pricing work?",
+    answer: "",
   },
 ];
 
-const socialLinks = [
-  { src: "/link.svg", alt: "Social Link 1" },
-  { src: "/link-1.svg", alt: "Social Link 2" },
-];
-
-export const FAQSection = (): JSX.Element => {
+export const FAQSection = () => {
   return (
-    <footer className="relative w-full bg-style rounded-[30px] overflow-hidden py-12 px-8">
-      <div className="flex flex-col max-w-[1120px] mx-auto items-center gap-[22px]">
-        <Image className="w-[122px] h-12" alt="Company Logo" src="/image-2.png" width={122} height={48} />
+    <section className="flex flex-col w-full max-w-[1121px] mx-auto items-start gap-12 p-12 relative bg-[white] rounded-[30px]">
+      <header className="inline-flex flex-col items-start gap-4 relative">
+        <h2 className="relative w-fit [font-family:'Dela_Gothic_One',Helvetica] font-normal text-style text-[40px] tracking-[-0.40px] leading-[44px] whitespace-nowrap">
+          FAQ&apos;s
+        </h2>
 
-        <div className="flex flex-col items-center gap-6">
-          <nav className="flex items-center gap-10">
-            {navigationLinks.map((link, index) => (
-              <Button
-                key={index}
-                variant="ghost"
-                className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-[22px] tracking-[0] leading-[30px] whitespace-nowrap hover:bg-transparent hover:text-white/80 p-0 h-auto"
-              >
-                {link.label}
-              </Button>
-            ))}
-          </nav>
+        <p className="relative w-fit [font-family:'Satoshi-Medium',Helvetica] font-medium text-[#333333] text-lg tracking-[-0.18px] leading-[22px] whitespace-nowrap">
+          We&apos;re happy to answer your questions
+        </p>
+      </header>
 
-          <div className="flex items-center gap-4 h-10">
-            {contactInfo.map((contact, index) => (
-              <div key={index} className="inline-flex items-center gap-2">
-                <Image className="w-5 h-5" alt={contact.alt} src={contact.icon} width={20} height={20} />
-                <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-base tracking-[0] leading-4 whitespace-nowrap">
-                  {contact.text}
-                </span>
-              </div>
-            ))}
-
-            {socialLinks.map((social, index) => (
-              <Button
-                key={index}
-                variant="ghost"
-                size="icon"
-                className="w-10 h-10 p-0 hover:bg-transparent"
-              >
-                <Image className="w-10 h-10" alt={social.alt} src={social.src} width={40} height={40} />
-              </Button>
-            ))}
-          </div>
-        </div>
-
-        <div className="flex flex-col items-start gap-[33px] w-full">
-          <Separator className="w-full bg-white/20" />
-
-          <div className="flex items-center justify-between w-full">
-            <p className="[font-family:'Satoshi-Regular',Helvetica] font-normal text-white text-sm tracking-[0] leading-[26px] whitespace-nowrap">
-              © Copyright 2022, All Rights Reserved
-            </p>
-
-            <p className="[font-family:'Satoshi-Regular',Helvetica] font-normal text-white text-sm text-right tracking-[0] leading-[26px] whitespace-nowrap">
-              Privacy Policy&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-              Terms &amp; Conditions
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <Image
-        className="absolute left-1/2 -translate-x-1/2 bottom-0 w-full max-w-[1374px] h-auto"
-        alt="Decorative footer pills"
-        src="/650aacaf7a4c369432c24135-footer-img-pills-svg.svg"
-        width={1374}
-        height={200}
-      />
-    </footer>
+      <Accordion
+        type="single"
+        collapsible
+        defaultValue="item-1"
+        className="flex flex-col items-start gap-4 w-full"
+      >
+        {faqData.map((faq) => (
+          <AccordionItem
+            key={faq.id}
+            value={faq.id}
+            className="w-full border-none"
+          >
+            <AccordionTrigger className="px-6 py-3 bg-[#f0f0f0] rounded-lg flex items-center justify-between w-full hover:no-underline data-[state=open]:bg-style data-[state=open]:text-white [&[data-state=open]>span]:text-white">
+              <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-style text-base tracking-[0] leading-5 text-left data-[state=open]:text-white">
+                {faq.question}
+              </span>
+            </AccordionTrigger>
+            {faq.answer && (
+              <AccordionContent className="px-6 pb-3 pt-2 bg-style rounded-b-lg">
+                <p className="[font-family:'Satoshi-Regular',Helvetica] font-normal text-[#ffffffb2] text-sm tracking-[0] leading-5">
+                  {faq.answer}
+                </p>
+              </AccordionContent>
+            )}
+          </AccordionItem>
+        ))}
+      </Accordion>
+    </section>
   );
 };
