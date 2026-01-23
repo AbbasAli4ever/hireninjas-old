@@ -19,7 +19,7 @@ const testimonials = [
     company: "European Tech Firm",
     role: "HR Director",
     logo: "/image-20-1.png",
-    image: "/image-19.png",
+    image: "/b9.png",
     stars: "/frame-2147224745.svg",
   },
   {

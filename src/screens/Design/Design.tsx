@@ -15,6 +15,7 @@ import { HeroSection } from "./sections/HeroSection/HeroSection";
 import { SliderSection } from "./sections/SliderSection/SliderSection";
 import { FAQSection } from "./sections/FAQSection/FAQSection";
 import { FooterSection } from "./sections/FooterSection/FooterSection";
+import OrbitCandidates from "./sections/OrbitCandidates/OrbitCandidates";
 
 // const roleBadges = [
 //   {
@@ -365,7 +366,9 @@ export const Design = (): JSX.Element => {
       <TestimonialsSection />
       <HeroBannerSection />
       <StatisticsSection />
+       <HeroContentSection />
       <FAQSection />
+      <OrbitCandidates/>
       <FooterSection />
       
     </div>

@@ -145,16 +145,16 @@ export const FeaturesHighlightSection = () => {
                   <div className="flex w-full lg:w-auto lg:flex-row flex-col gap-3">
                     <Button className="h-12 px-[26px] py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg ">
                       <CalendarIcon className="w-5 h-5" />
-                      <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-base tracking-[-0.32px] leading-4 whitespace-nowrap">
+                      <span className="[font-family:'Satoshi-Bold',Helvetica] font-medium text-white text-base tracking-[-0.32px] leading-4 whitespace-nowrap">
                         Hire Talent Now
                       </span>
                     </Button>
-                  
+
                     <Button
                       variant="outline"
                       className="group h-12 px-[26px] py-3.5 border-[#170206] border-2 rounded-lg hover:bg-[#170206]">
                       {/* <PhoneIcon className="w-5 h-5" /> */}
-                      <span className="font-satoshi font-bold text-black text-base tracking-[-0.32px] leading-4 whitespace-nowrap group-hover:text-white transition-colors">
+                      <span className="font-satoshi font-medium text-black text-base tracking-[-0.32px] leading-4 whitespace-nowrap group-hover:text-white transition-colors">
                         Hire Remote Teams
                       </span>
                     </Button>
@@ -171,32 +171,28 @@ export const FeaturesHighlightSection = () => {
                             className={`absolute ${message.position} flex`}
                           >
                             <div
-                              className={`inline-flex flex-col gap-[5.23px] ${
-                                message.isOwn ? "items-end" : "items-start"
-                              }`}
+                              className={`inline-flex flex-col gap-[5.23px] ${message.isOwn ? "items-end" : "items-start"
+                                }`}
                             >
                               <div
-                                className={`inline-flex items-start gap-[6.54px] p-[10.28px] rounded-[20.57px] ${
-                                  message.isOwn
+                                className={`inline-flex items-start gap-[6.54px] p-[10.28px] rounded-[20.57px] ${message.isOwn
                                     ? "bg-[#2d82ff]"
                                     : "bg-white border-[0.65px] border-solid border-[#ececec]"
-                                }`}
+                                  }`}
                               >
                                 <p
-                                  className={`max-w-[166.07px] [font-family:'BDO_Grotesk-Regular',Helvetica] font-normal text-[10.3px] tracking-[-0.10px] leading-[14.4px] ${
-                                    message.isOwn
+                                  className={`max-w-[166.07px] [font-family:'BDO_Grotesk-Regular',Helvetica] font-normal text-[10.3px] tracking-[-0.10px] leading-[14.4px] ${message.isOwn
                                       ? "text-white"
                                       : "text-neutral-700"
-                                  }`}
+                                    }`}
                                 >
                                   {message.text}
                                 </p>
                               </div>
 
                               <div
-                                className={`inline-flex items-start gap-[2.62px] ${
-                                  message.isOwn ? "justify-end" : ""
-                                }`}
+                                className={`inline-flex items-start gap-[2.62px] ${message.isOwn ? "justify-end" : ""
+                                  }`}
                               >
                                 {message.isOwn && (
                                   <Image
@@ -251,22 +247,135 @@ export const FeaturesHighlightSection = () => {
                 </div>
               </div>
             </TabsContent>
-
             <TabsContent value="hire-pay" className="mt-[58px]">
-              <div className="flex w-full max-w-[1120px] mx-auto items-center justify-center p-8">
-                <p className="text-center text-lg opacity-70">
-                  Content for Hire & Pay section
-                </p>
+              <div className="flex w-full max-w-[1120px] mx-auto items-center justify-between gap-9">
+                {/* LEFT CONTENT */}
+                <div className="flex flex-col w-full max-w-[509px] items-start gap-6">
+                  <h3 className=" text-[28px] font-bold">
+                    Hire & Pay, Without Local Entities
+                  </h3>
+
+                  <p className="opacity-70 text-sm ">
+                    Expand globally without legal headaches.
+                  
+                  
+                  </p>
+<h3 className=" text-[14px] font-semibold">
+                     With HireNinja, you can
+                  </h3>
+                  <ul className="flex flex-col gap-3">
+                    {[
+                      "Hire Full-Time Employees or Contractors",
+                      "Pay Salaries in Multiple Currencies",
+                      "Stay Compliant With Local Labor Laws",
+                      "Manage Payroll, Benefits, Leaves & Attendance",
+                    ].map((item, i) => (
+                      <li key={i} className="flex items-start gap-2">
+                         <Image
+                          src="/tick.svg"
+                          alt="Tick"
+                          width={23}
+                          height={23}
+                          className="mt-[2px]"
+                        /> 
+                        <span className="text-[14px] font-semibold">{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                   <Button className="h-12 w-fit px-[26px] py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg flex items-center gap-2">
+                    <CalendarIcon className="w-5 h-5" />
+                    <span className="font-medium text-white text-[13px]">
+                      Hire Talent Now
+                    </span>
+                  </Button>
+                </div>
+
+                {/* RIGHT IMAGE CARD */}
+                <div className="relative w-full max-w-[586.1px] h-[461px]">
+                  <Card className="h-full overflow-hidden rounded-[20px]">
+                    <Image
+                      src="/tab-2.svg"
+                      alt="Hire and Pay"
+                      fill
+                      className="object-cover"
+                    />
+                  </Card>
+
+                  {/* STAT OVERLAY */}
+                  <div className="absolute bottom-6 flex flex-col gap-2 left-6 bg-white rounded-xl shadow-lg px-6 py-3">
+                    <Image
+                      src="/place.svg"
+                      alt="Hire and Pay"
+                     width={40}
+                          height={40}
+                      className="object-cover"
+                    />
+                    <p className="text-xs text-[#808D9E]">Engagement</p>
+                    <p className="text-2xl font-bold">20k</p>
+                    <p className="text-xs text-[#808D9E] font-medium"><span className=" text-green-600 pr-1">37.8%</span>this week </p>
+                  </div>
+                </div>
               </div>
             </TabsContent>
 
             <TabsContent value="payroll" className="mt-[58px]">
-              <div className="flex w-full max-w-[1120px] mx-auto items-center justify-center p-8">
-                <p className="text-center text-lg opacity-70">
-                  Content for Payroll & EOR section
-                </p>
+              <div className="flex w-full max-w-[1120px] mx-auto items-center justify-between gap-8">
+                {/* LEFT IMAGE */}
+                <div className="relative w-full max-w-[586.1px] h-[461px]">
+                  <Card className="h-full overflow-hidden rounded-[20px]">
+                    <Image
+                      src="/tab-3.svg"
+                      alt="Payroll and EOR"
+                      fill
+                      className="object-cover"
+                    />
+                  </Card>
+                </div>
+
+                {/* RIGHT CONTENT */}
+                <div className="flex flex-col max-w-[520px] gap-6">
+                  <h3 className=" text-[28px] leading-8 font-bold">
+                    Payroll & Employer of Record (EOR)
+                  </h3>
+
+                  <p className="text-black font-medium text-[14px] ">
+                    We manage:
+                  </p>
+
+                  <ul className="flex flex-col gap-3">
+                    {[
+                      "Payroll processing",
+                      "Employment contracts",
+                      "Onboarding & offboarding",
+
+                    ].map((item, i) => (
+                      <li key={i} className="flex items-start gap-3">
+                        <Image
+                          src="/tick.svg"
+                          alt="Tick"
+                          width={23}
+                          height={23}
+                          className="mt-[2px]"
+                        />
+   <span className="text-[14px] font-semibold">{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <h3 className=" text-[16px] leading-8 font-bold">
+                    All under one powerful system.
+                  </h3>
+
+
+                  <Button className="h-12 w-fit px-[26px] py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg flex items-center gap-2">
+                    <CalendarIcon className="w-5 h-5" />
+                    <span className="font-medium text-white text-[13px]">
+                      Hire Talent Now
+                    </span>
+                  </Button>
+                </div>
               </div>
-            </TabsContent>
+            </TabsContent>    
           </Tabs>
         </div>
       </div>
