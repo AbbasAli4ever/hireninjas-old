@@ -1,13 +1,15 @@
+"use client";
 import Image from "next/image";
 import { Card, CardContent } from "@/components/ui/card";
+import { useState } from "react";
 
 const industries = [
   {
     title: "SaaS & Tech Startups",
     bgImage: "url(..//frame-2147224383.png)",
-    isWide: true,
-    textPosition: "left-5 bottom-5",
-    rotation: "",
+    isWide: false,
+    textPosition: "left-[-97px] bottom-[116px]",
+    rotation: "-rotate-90",
     featuresImage: "/features-2.svg",
   },
   {
@@ -53,9 +55,10 @@ const industries = [
 ];
 
 export const StatisticsSection = () => {
+  const [activeIndex, setActiveIndex] = useState(0);
   return (
     <section className="relative w-full bg-[#fffafb] py-24 overflow-hidden">
-      <div className="container mx-auto px-4 max-w-[1121px]">
+      <div className="container mx-auto max-w-[1221px]">
         <div className="flex flex-col items-start justify-center gap-4 mb-12">
           <h2 className="text-center [font-family:'Dela_Gothic_One',Helvetica] font-normal text-style text-[40px] tracking-[-0.40px] leading-[44px]">
             Industries We Serve
@@ -67,23 +70,38 @@ export const StatisticsSection = () => {
           </p>
         </div>
 
-        <div className="flex items-center gap-6">
+        <div className="flex items-stretch gap-6 overflow-hidden">
+
           {industries.map((industry, index) => (
             <Card
               key={index}
-              className={`relative ${
-                industry.isWide ? "flex-1" : "w-[120px]"
-              } h-[315px] rounded-2xl overflow-hidden border-0 bg-transparent`}
+              onMouseEnter={() => setActiveIndex(index)}
+              className={`relative h-[315px] rounded-2xl overflow-hidden border-0 bg-transparent
+  transition-[flex-basis] duration-500 ease-in-out flex-shrink-0
+  ${activeIndex === index ? "basis-[420px]" : "basis-[120px]"}`}
               style={{
-                background: `linear-gradient(270deg,rgba(0,0,0,0) 53%,rgba(0,0,0,1) 100%),${industry.bgImage} 50% 50% / cover,linear-gradient(0deg,rgba(255,255,255,1) 0%,rgba(255,255,255,1) 100%)`,
+                background: `linear-gradient(270deg,rgba(0,0,0,0) 53%,rgba(0,0,0,1) 100%),${industry.bgImage} 50% 50% / cover`,
               }}
             >
+
+
               <CardContent className="relative w-full h-full p-0">
                 <div
-                  className={`absolute ${industry.textPosition} ${industry.rotation} [font-family:'Inter_Display-Bold',Helvetica] font-bold text-white text-2xl tracking-[0] leading-[31.2px] whitespace-nowrap`}
+                  className={`
+    absolute
+    transition-all duration-500 ease-in-out
+    [font-family:'Inter_Display-Bold',Helvetica]
+    font-bold text-white text-2xl whitespace-nowrap
+
+    ${activeIndex === index
+                      ? "left-6 bottom-6 rotate-0"
+                      : `${industry.textPosition} ${industry.rotation}`
+                    }
+  `}
                 >
                   {industry.title}
                 </div>
+
 
                 <Image
                   className="absolute w-full left-0 bottom-[-156px] h-[11px]"
