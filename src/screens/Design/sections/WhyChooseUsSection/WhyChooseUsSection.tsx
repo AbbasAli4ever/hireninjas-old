@@ -121,7 +121,7 @@ export const WhyChooseUsSection = () => {
             />
 
             
-            <CardContent className="p-0 flex flex-col gap-2 relative z-10">
+            <CardContent className="p-0 flex flex-col gap-2 relative z-5">
               <div className="inline-flex items-center">
                 <span className={`font-satoshi font-bold text-white text-[35px] lg:text-[44px] leading-[52px] whitespace-nowrap tabular-nums ${trackingMap[stat.id] ?? "tracking-[0px]"}`}>
                   <span>{stat.prefix}</span>

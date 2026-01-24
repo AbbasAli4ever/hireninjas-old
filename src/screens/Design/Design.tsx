@@ -366,11 +366,8 @@ export const Design = (): JSX.Element => {
       <TestimonialsSection />
       <HeroBannerSection />
       <StatisticsSection />
-  
-       
       <FAQSection />
-           <HeroContentSection />
-      
+      <HeroContentSection />
       <OrbitCandidates/>
       <FooterSection />
       
