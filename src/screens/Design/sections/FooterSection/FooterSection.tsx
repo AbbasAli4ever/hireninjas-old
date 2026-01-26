@@ -29,64 +29,67 @@ const socialLinks = [
 
 export const FooterSection = () => {
   return (
-    <footer className="relative w-full bg-style rounded-[30px] overflow-hidden py-12 px-8">
-      <div className="flex flex-col max-w-[1120px] mx-auto items-center gap-[22px]">
-        <Image className="w-[122px] h-12" alt="Company Logo" src="/image-2.png" width={122} height={48} />
+    <footer className="relative w-full bg-style rounded-[20px] lg:rounded-[30px] overflow-hidden py-8 lg:py-12 px-6 lg:px-8">
+      <div className="flex flex-col max-w-[1120px] mx-auto items-center gap-[16px] lg:gap-[22px]">
+        <Image className="w-[90px] lg:w-[122px] h-[35px] lg:h-12" alt="Company Logo" src="/image-2.png" width={122} height={48} />
 
-        <div className="flex flex-col items-center gap-6">
-          <nav className="flex items-center gap-10">
+        <div className="flex flex-col items-center gap-4 lg:gap-6 w-full">
+          <nav className="flex flex-wrap items-center justify-center gap-4 lg:gap-10">
             {navigationLinks.map((link, index) => (
               <Button
                 key={index}
                 variant="ghost"
-                className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-[22px] tracking-[0] leading-[30px] whitespace-nowrap hover:bg-transparent hover:text-white/80 p-0 h-auto"
+                className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-[14px] lg:text-[22px] tracking-[0] leading-[20px] lg:leading-[30px] hover:bg-transparent hover:text-white/80 p-0 h-auto"
               >
                 {link.label}
               </Button>
             ))}
           </nav>
 
-          <div className="flex items-center gap-4 h-10">
-            {contactInfo.map((contact, index) => (
-              <div key={index} className="inline-flex items-center gap-2">
-                <Image className="w-5 h-5" alt={contact.alt} src={contact.icon} width={20} height={20} />
-                <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-base tracking-[0] leading-4 whitespace-nowrap">
-                  {contact.text}
-                </span>
-              </div>
-            ))}
+          <div className="flex flex-col lg:flex-row items-center gap-3 lg:gap-4 w-full lg:w-auto">
+            <div className="flex flex-col lg:flex-row items-center gap-3 lg:gap-4">
+              {contactInfo.map((contact, index) => (
+                <div key={index} className="inline-flex items-center gap-2">
+                  <Image className="w-[18px] lg:w-5 h-[18px] lg:h-5" alt={contact.alt} src={contact.icon} width={20} height={20} />
+                  <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-[14px] lg:text-base tracking-[0] leading-4">
+                    {contact.text}
+                  </span>
+                </div>
+              ))}
+            </div>
 
-            {socialLinks.map((social, index) => (
-              <Button
-                key={index}
-                variant="ghost"
-                size="icon"
-                className="w-10 h-10 p-0 hover:bg-transparent"
-              >
-                <Image className="w-10 h-10" alt={social.alt} src={social.src} width={40} height={40} />
-              </Button>
-            ))}
+            <div className="flex items-center gap-2 lg:gap-0">
+              {socialLinks.map((social, index) => (
+                <Button
+                  key={index}
+                  variant="ghost"
+                  size="icon"
+                  className="w-[36px] lg:w-10 h-[36px] lg:h-10 p-0 hover:bg-transparent"
+                >
+                  <Image className="w-[36px] lg:w-10 h-[36px] lg:h-10" alt={social.alt} src={social.src} width={40} height={40} />
+                </Button>
+              ))}
+            </div>
           </div>
         </div>
 
-        <div className="flex flex-col items-start gap-[33px] w-full">
+        <div className="flex flex-col items-start gap-[20px] lg:gap-[33px] w-full">
           <Separator className="w-full bg-white/20" />
 
-          <div className="flex items-center justify-between w-full">
-            <p className="[font-family:'Satoshi-Regular',Helvetica] font-normal text-white text-sm tracking-[0] leading-[26px] whitespace-nowrap">
+          <div className="flex flex-col lg:flex-row items-center lg:items-center justify-between gap-4 lg:gap-0 w-full">
+            <p className="[font-family:'Satoshi-Regular',Helvetica] font-normal text-white text-[12px] lg:text-sm tracking-[0] leading-[20px] lg:leading-[26px] text-center lg:text-left">
               © Copyright 2022, All Rights Reserved
             </p>
 
-            <p className="[font-family:'Satoshi-Regular',Helvetica] font-normal text-white text-sm text-right tracking-[0] leading-[26px] whitespace-nowrap">
-              Privacy Policy&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-              Terms &amp; Conditions
+            <p className="[font-family:'Satoshi-Regular',Helvetica] font-normal text-white text-[12px] lg:text-sm text-center lg:text-right tracking-[0] leading-[20px] lg:leading-[26px]">
+              Privacy Policy&nbsp;&nbsp;&nbsp;&nbsp;Terms &amp; Conditions
             </p>
           </div>
         </div>
       </div>
 
       <Image
-        className="absolute left-1/2 -translate-x-1/2 bottom-0 w-full max-w-[1374px] h-auto"
+        className="absolute left-1/2 -translate-x-1/2 bottom-0 w-full max-w-[1374px] h-auto hidden lg:block"
         alt="Decorative footer pills"
         src="/650aacaf7a4c369432c24135-footer-img-pills-svg.svg"
         width={1374}

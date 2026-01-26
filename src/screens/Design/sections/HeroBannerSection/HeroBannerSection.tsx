@@ -31,7 +31,7 @@ const featureCards = [
 
 export const HeroBannerSection = (): JSX.Element => {
   return (
-    <section className="relative w-full bg-white py-[100px]">
+    <section className="relative w-full bg-white py-[50px] lg:py-[100px]">
       <Image
         className="absolute inset-0 w-full h-full object-cover"
         alt="Background"
@@ -39,94 +39,93 @@ export const HeroBannerSection = (): JSX.Element => {
         fill
       />
 
-      <div className="relative flex flex-col max-w-[1120px] mx-auto items-center gap-12 px-4">
-        <header className="flex flex-col items-center gap-4">
-          <h2 className="[font-family:'Dela_Gothic_One',Helvetica] font-normal text-style text-[40px] text-center tracking-[-0.40px] leading-[44px]">
+      <div className="relative flex flex-col max-w-[1120px] mx-auto items-center gap-8 lg:gap-12 px-[24px] lg:px-4">
+        <header className="flex flex-col items-center gap-2 lg:gap-4">
+          <h2 className="[font-family:'Dela_Gothic_One',Helvetica] font-normal text-style text-[28px] lg:text-[40px] text-center tracking-[-0.28px] lg:tracking-[-0.40px] leading-[32px] lg:leading-[44px]">
             How Hireninjas Works
           </h2>
 
-          <p className="max-w-[772px] opacity-70 [font-family:'Satoshi-Medium',Helvetica] font-medium text-style text-lg text-center tracking-[-0.18px] leading-[22px]">
-            Unlike traditional EORs, Hireninjas operates with
-            <br />
-            fully managed systems and dedicated teams.
+          <p className="max-w-[772px] opacity-70 [font-family:'Satoshi-Medium',Helvetica] font-medium text-style text-[14px] lg:text-lg text-center tracking-[-0.14px] lg:tracking-[-0.18px] leading-[20px] lg:leading-[22px]">
+            Unlike traditional EORs, Hireninjas operates with fully managed systems and dedicated teams.
           </p>
         </header>
 
-        <div className="flex flex-col items-start gap-6 w-full">
-          <div className="flex items-center gap-6 w-full">
-            <Image
-              className="flex-1 h-[299px] rounded-2xl object-cover"
-              alt="Team collaboration"
-              src="/rectangle-188.png"
-              width={540}
-              height={299}
-            />
+      
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 w-full">
 
-            {featureCards.slice(0, 2).map((card, index) => (
-              <Card
-                key={index}
-                className="w-[270px] h-[299px] bg-[#ffffff99] rounded-2xl border-none backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] before:content-[''] before:absolute before:inset-0 before:p-0.5 before:rounded-2xl before:[background:linear-gradient(180deg,rgba(255,255,255,1)_0%,rgba(239,210,210,0.5)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none"
-              >
-                <CardContent className="flex flex-col h-full items-start justify-between p-6">
-                  <Image
-                    className={`${card.iconWidth || "w-12"} h-12`}
-                    alt={card.title}
-                    src={card.icon}
-                    width={48}
-                    height={48}
-                  />
+        {/* First image */}
+<Image
+  className="col-span-1 lg:col-span-6 h-[200px] lg:h-[299px] rounded-2xl object-cover"
+  alt="Team collaboration"
+  src="/rectangle-188.png"
+  width={540}
+  height={299}
+/>
 
-                  <div className="flex flex-col items-start gap-2 w-full">
-                    <h3 className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-style text-2xl tracking-[0] leading-7 whitespace-pre-line">
-                      {card.title}
-                    </h3>
+{/* First two cards */}
+{featureCards.slice(0, 2).map((card, index) => (
+  <Card
+    key={index}
+    className="col-span-1 lg:col-span-3 h-[240px] lg:h-[299px] bg-[#ffffff99] rounded-2xl border-none backdrop-blur-[2px]"
+  >
+    <CardContent className="flex flex-col h-full justify-between p-4 lg:p-6">
+      <Image
+        className={`${card.iconWidth || "w-10 lg:w-12"} h-10 lg:h-12`}
+        alt={card.title}
+        src={card.icon}
+        width={48}
+        height={48}
+      />
 
-                    <p className="[font-family:'Satoshi-Regular',Helvetica] font-normal text-[#333333] text-sm tracking-[0] leading-[19.6px]">
-                      {card.description}
-                    </p>
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
+      <div>
+        <h3 className="font-bold text-[18px] lg:text-2xl whitespace-pre-line">
+          {card.title}
+        </h3>
+        <p className="text-[12px] lg:text-sm opacity-80">
+          {card.description}
+        </p>
+      </div>
+    </CardContent>
+  </Card>
+))}
 
-          <div className="flex items-center gap-6 w-full">
-            {featureCards.slice(2, 4).map((card, index) => (
-              <Card
-                key={index}
-                className="w-[270px] h-[299px] bg-[#ffffff99] rounded-2xl border-none backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] before:content-[''] before:absolute before:inset-0 before:p-0.5 before:rounded-2xl before:[background:linear-gradient(180deg,rgba(255,255,255,1)_0%,rgba(239,210,210,0.5)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none"
-              >
-                <CardContent className="flex flex-col h-full items-start justify-between p-6">
-                  <Image
-                    className={`${card.iconWidth || "w-12"} h-12`}
-                    alt={card.title}
-                    src={card.icon}
-                    width={48}
-                    height={48}
-                  />
+{/* Next two cards */}
+{featureCards.slice(2, 4).map((card, index) => (
+  <Card
+    key={index}
+    className="col-span-1 lg:col-span-3 h-[240px] lg:h-[299px] bg-[#ffffff99] rounded-2xl border-none backdrop-blur-[2px]"
+  >
+    <CardContent className="flex flex-col h-full justify-between p-4 lg:p-6">
+      <Image
+        className={`${card.iconWidth || "w-10 lg:w-12"} h-10 lg:h-12`}
+        alt={card.title}
+        src={card.icon}
+        width={48}
+        height={48}
+      />
 
-                  <div className="flex flex-col items-start gap-2 w-full">
-                    <h3 className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-style text-2xl tracking-[0] leading-7 whitespace-pre-line">
-                      {card.title}
-                    </h3>
+      <div>
+        <h3 className="font-bold text-[18px] lg:text-2xl whitespace-pre-line">
+          {card.title}
+        </h3>
+        <p className="text-[12px] lg:text-sm opacity-80">
+          {card.description}
+        </p>
+      </div>
+    </CardContent>
+  </Card>
+))}
 
-                    <p className="[font-family:'Satoshi-Regular',Helvetica] font-normal text-[#333333] text-sm tracking-[0] leading-[19.6px]">
-                      {card.description}
-                    </p>
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
+{/* Second image */}
+<Image
+  className="col-span-1 lg:col-span-6 h-[200px] lg:h-[299px] rounded-2xl object-cover"
+  alt="Team collaboration"
+  src="/rectangle-188-1.png"
+  width={540}
+  height={299}
+/>
+</div>
 
-            <Image
-              className="flex-1 h-[299px] rounded-2xl object-cover"
-              alt="Professional workspace"
-              src="/rectangle-188-1.png"
-              width={540}
-              height={299}
-            />
-          </div>
-        </div>
       </div>
     </section>
   );

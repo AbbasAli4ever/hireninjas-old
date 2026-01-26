@@ -23,30 +23,30 @@ const solutions = [
 
 export const TestimonialsSection = (): JSX.Element => {
   return (
-    <section className="flex flex-row justify-center max-w-[1440px] mx-auto gap-[23px] pb-[150px] pt-[87px]">
-      <Card className="w-full max-w-[548px] bg-[#FFFFFF] rounded-[20px]">
-      <CardContent className="flex flex-col items-start gap-6 p-6">
-        <h2 className="[font-family:'Inter_Display-Bold',Helvetica] font-bold text-style text-2xl tracking-[0] leading-[28.8px] whitespace-nowrap">
+    <section className="flex flex-col lg:flex-row justify-center max-w-[1440px] mx-auto gap-[20px] lg:gap-[23px] px-[24px] lg:px-[40px] pb-[60px] lg:pb-[150px] pt-[40px] lg:pt-[87px]">
+      <Card className="w-full lg:max-w-[548px] bg-[#FFFFFF] rounded-[20px]">
+      <CardContent className="flex flex-col items-start gap-4 lg:gap-6 p-4 lg:p-6">
+        <h2 className="[font-family:'Inter_Display-Bold',Helvetica] font-bold text-style text-[18px] lg:text-2xl tracking-[0] leading-[24px] lg:leading-[28.8px]">
           <span className="text-[#170206]">Common </span>
           <span className="text-[#e7000b]">Problems</span>
           <span className="text-[#170206]"> We Eliminate</span>
         </h2>
 
-        <div className="flex flex-col items-start gap-3 w-full">
+        <div className="flex flex-col items-start gap-2 lg:gap-3 w-full">
           {problems.map((problem, index) => (
             <Badge
               key={index}
               variant="secondary"
-              className="flex items-center gap-2 p-4 w-full bg-[#ffe5ea] rounded-lg hover:bg-[#ffe5ea]"
+              className="flex items-center gap-2 p-3 lg:p-4 w-full bg-[#ffe5ea] rounded-lg hover:bg-[#ffe5ea]"
             >
               <Image
-                className="w-[22px] h-[22px]"
+                className="w-[18px] h-[18px] lg:w-[22px] lg:h-[22px] flex-shrink-0"
                 alt="Problem indicator"
                 src="/frame-2147224702.svg"
                 width={22}
                 height={22}
               />
-              <span className="text-style text-sm leading-[14px] whitespace-nowrap [font-family:'Satoshi-Bold',Helvetica] font-bold tracking-[0]">
+              <span className="text-style text-[12px] lg:text-sm leading-[14px] [font-family:'Satoshi-Bold',Helvetica] font-bold tracking-[0]">
                 {problem}
               </span>
             </Badge>
@@ -54,47 +54,47 @@ export const TestimonialsSection = (): JSX.Element => {
         </div>
       </CardContent>
       </Card>
-      <Card className="w-full max-w-[548px] bg-white rounded-[20px]">
-      <CardContent className="flex flex-col items-start gap-6 p-6">
-        <h2 className="font-inter font-bold text-style text-2xl tracking-[0] leading-[28.8px] text-[#170206]">
+      <Card className="w-full lg:max-w-[548px] bg-white rounded-[20px]">
+      <CardContent className="flex flex-col items-start gap-4 lg:gap-6 p-4 lg:p-6">
+        <h2 className="font-inter font-bold text-style text-[18px] lg:text-2xl tracking-[0] leading-[24px] lg:leading-[28.8px] text-[#170206]">
           Hireninjas replaces uncertainty with a proven hiring system{" "}
-          <span className="inline-flex items-center gap-1 whitespace-nowrap">
+          <span className="inline-flex items-center gap-1">
             fast
-            <Image src="/fast.svg" alt="fast icon" width={20} height={20} />
+            <Image src="/fast.svg" alt="fast icon" width={18} height={18} className="w-[16px] h-[16px] lg:w-[20px] lg:h-[20px]" />
           </span>{" "}
-        
-          <span className="inline-flex items-center gap-1 whitespace-nowrap">
+
+          <span className="inline-flex items-center gap-1">
             flexible
-            <Image src="/flexible.svg" alt="flexible icon" width={20} height={20} />
+            <Image src="/flexible.svg" alt="flexible icon" width={18} height={18} className="w-[16px] h-[16px] lg:w-[20px] lg:h-[20px]" />
           </span>{" "}
           and{" "}
           <span className="text-[#03A740]">risk-free</span>
           <span className="text-[#170206]">.</span>
         </h2>
 
-        <div className="flex flex-col items-start gap-3 w-full">
+        <div className="flex flex-col items-start gap-2 lg:gap-3 w-full">
           {solutions.map((solution, index) => (
             <Badge
               key={index}
               variant="secondary"
-              className="flex items-center gap-2 p-4 w-full bg-[#F4F4F4] rounded-lg hover:bg-[#F4F4F4]">
+              className="flex items-center gap-2 p-3 lg:p-4 w-full bg-[#F4F4F4] rounded-lg hover:bg-[#F4F4F4]">
               <Image
-                className="w-[22px] h-[22px]"
-                alt="Problem indicator"
+                className="w-[18px] h-[18px] lg:w-[22px] lg:h-[22px] flex-shrink-0"
+                alt="Solution indicator"
                 src="/green-tick.svg"
                 width={22}
                 height={22}
               />
-              <span className="text-style text-sm leading-[14px] whitespace-nowrap [font-family:'Satoshi-Bold',Helvetica] font-bold tracking-[0]">
+              <span className="text-style text-[12px] lg:text-sm leading-[14px] [font-family:'Satoshi-Bold',Helvetica] font-bold tracking-[0]">
                 {solution}
               </span>
             </Badge>
           ))}
         </div>
         <div className="flex w-full justify-end">
-          <Button className="h-12 px-[26px] py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg ">
-            <CalendarIcon className="w-5 h-5" />
-            <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-base tracking-[-0.32px] leading-4 whitespace-nowrap">
+          <Button className="h-[44px] lg:h-12 px-[20px] lg:px-[26px] py-[12px] lg:py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg">
+            <CalendarIcon className="w-[18px] lg:w-5 h-[18px] lg:h-5" />
+            <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-[14px] lg:text-base tracking-[-0.28px] lg:tracking-[-0.32px] leading-4 whitespace-nowrap">
               Hire Talent Now
             </span>
           </Button>
@@ -102,6 +102,6 @@ export const TestimonialsSection = (): JSX.Element => {
       </CardContent>
       </Card>
     </section>
-    
+
   );
 };
