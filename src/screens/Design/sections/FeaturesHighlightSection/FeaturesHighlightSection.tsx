@@ -165,7 +165,7 @@ export const FeaturesHighlightSection = () => {
                   </div>
                 </div>
 
-                <div className="relative w-full max-w-[586.1px] h-[461px] lg:mx-0 mx-[23px] ">
+                <div className="relative w-full max-w-[586.1px] lg:h-[461px] h-[260px] lg:mx-0 mx-[23px] ">
                   <Card className="absolute top-0 left-0 lg:w-[267px] lg:h-[461px] w-[155px] h-[295px] bg-neutral-10 lg:rounded-[20.57px] rounded-[13.158px] overflow-hidden border-[0.86px] border-solid border-[#ececec] shadow-[3.43px_3.43px_47.99px_#00000014]">
                     <CardContent className="p-0  h-full flex lg:items-center">
                       <div className="lg:mt-[0.3px] mt-[19.9px] h-[397.86px] lg:ml-[20.6px] mx-[10px] w-[225.41px] relative overflow-hidden">

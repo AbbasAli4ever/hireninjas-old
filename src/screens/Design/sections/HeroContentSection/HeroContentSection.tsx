@@ -12,7 +12,7 @@ const testimonials = [
     company: "US-Based SaaS Company",
     role: "CTO",
     logo: "/image 20.svg",
-    image: "/t1.svg",
+    image: "/image 19.svg",
     stars: "/frame-2147224745.svg",
   },
   {
@@ -58,17 +58,23 @@ export const HeroContentSection = (): JSX.Element => {
         alt="Vector"
         width={1539}
         height={460}
-        className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none"
+        className="absolute lg:left-[63%] left-[104%] lg:top-1/2 top-[71%] -translate-x-1/2 -translate-y-1/2 pointer-events-none transform-gpu z-0"
       />
+      <Image
+        src="/Ellipse 31.svg"
+        alt="Background"
+        width={319}
+        height={319}
+        className="absolute left-[50%] lg:left-[30%] lg:top-1/2 top-[71%] -translate-x-1/2 -translate-y-1/2 pointer-events-none transform-gpu"
 
+      />
+      
+      <div className="relative lg:max-w-[1440px] w-full mx-auto px-[35px] lg:px-8">
 
-      <div className="relative max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-
-        <div className="relative min-h-[500px] sm:min-h-[600px] lg:min-h-[650px]">
+        <div className="relative min-h-[500px] lg:min-h-[650px]">
 
           {/* Slider Container */}
-          {/* Slider Container */}
-          <div className="relative w-full h-full overflow-hidden">
+          <div className="relative w-full h-full overflow-hidden ">
 
             <div
               className="flex transition-transform duration-700 ease-in-out will-change-transform"
@@ -78,26 +84,27 @@ export const HeroContentSection = (): JSX.Element => {
               {testimonials.map((testimonial, index) => (
                 <div
                   key={index}
-                  className="min-w-full flex-shrink-0"
+                  className=" flex-shrink-0 w-full justify-center"
                 >
                   <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center max-w-6xl mx-auto">
-
+                  
                     {/* Image Section */}
-                    <div className="relative w-full h-[300px] sm:h-[400px] lg:h-[500px] rounded-lg overflow-hidden order-2 lg:order-1">
+                    <div className="relative w-full h-[300px] sm:h-[400px] lg:h-[500px] rounded-lg overflow-hidden order-2 lg:order-1 self-start lg:self-start lg:mt-8">
+                      
                       <Image
                         src={testimonial.image}
                         alt="Testimonial"
                         fill
-                        className="object-cover object-top"
+                        className="object-cover object-top w-full max-w-[300px] sm:max-w-[400px] lg:w-[455px] lg:h-[500px]"
                         priority={index === 0}
                       />
                     </div>
 
                     {/* Content Section */}
-                    <div className="flex flex-col justify-center space-y-6 order-1 lg:order-2">
+                    <div className="flex flex-col justify-center lg:space-y-6 order-1 lg:order-2">
 
                       {/* Stars */}
-                      <div className="flex justify-center lg:justify-start">
+                      <div className="flex justify-start">
                         <Image
                           src={testimonial.stars}
                           alt="5 star rating"
@@ -108,24 +115,24 @@ export const HeroContentSection = (): JSX.Element => {
                       </div>
 
                       {/* Quote */}
-                      <blockquote className="text-white font-bold text-lg sm:text-xl lg:text-2xl xl:text-3xl leading-relaxed text-center lg:text-left">
+                      <blockquote className="lg:max-w-full max-w-[300px] text-white font-satoshi font-medium tracking-wide lg:font-bold text-[16px] sm:text-xl lg:text-2xl xl:text-3xl lg:leading-relaxed leading-[17.039px] text-left">
                         "{testimonial.quote}"
                       </blockquote>
 
                       {/* Company Info */}
-                      <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 sm:gap-6 pt-4">
-                        <div className="text-center sm:text-left">
-                          <div className="text-white font-bold text-base sm:text-lg lg:text-xl">
+                      <div className="flex flex-row lg:items-center justify-start gap-4 sm:gap-6 pt-4">
+                        <div className="text-left">
+                          <div className="text-white font-bold sm:text-lg text-[14.604px] lg:text-xl">
                             {testimonial.company}
                           </div>
-                          <div className="text-white/90 text-sm sm:text-base">
+                          <div className="text-white/90 text-left text-[9.736px] lg:text-base leading-[7.302px] lg:leading-[12px]">
                             {testimonial.role}
                           </div>
                         </div>
 
-                        <div className="hidden sm:block w-[1px] h-12 bg-white/30" />
+                        <div className=" w-[1px] lg:h-12 h-[24.3px] bg-white/30" />
 
-                        <div className="relative w-24 h-8 sm:w-28 sm:h-9 lg:w-32 lg:h-10">
+                        <div className="relative w-[74.848px] h-[23.732px] sm:w-28 sm:h-9 lg:w-32 lg:h-10">
                           <Image
                             src={testimonial.logo}
                             alt="Company Logo"
@@ -134,25 +141,25 @@ export const HeroContentSection = (): JSX.Element => {
                           />
                         </div>
                       </div>
-                      <div className="absolute bottom-0 flex gap-4 sm:gap-6 mb-16 sm:mb-20">
+                      <div className="absolute lg:bottom-[31px] bottom-[-45px] w-full flex justify-center lg:justify-start gap-4 lg:gap-[56px] mb-16 sm:mb-20 z-10 ">
                         <Button
                           variant="outline"
                           size="icon"
                           onClick={prevSlide}
-                          className="rounded-full border-2 border-white bg-transparent hover:bg-white/20 transition-colors w-10 h-10 sm:w-12 sm:h-12"
+                          className=" rounded-full border-2 border-white bg-transparent hover:bg-white/20 transition-colors w-10 h-10 sm:w-12 sm:h-12"
                           aria-label="Previous testimonial"
                         >
-                          <ChevronLeftIcon className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
+                          <ChevronLeftIcon className="!w-5 !h-5 lg:!w-[24px] lg:!h-[24px] text-white " />
                         </Button>
 
                         <Button
                           variant="outline"
                           size="icon"
                           onClick={nextSlide}
-                          className="rounded-full border-2 border-white bg-transparent hover:bg-white/20 transition-colors w-10 h-10 sm:w-12 sm:h-12"
+                          className=" rounded-full border-2 border-white bg-transparent hover:bg-white/20 transition-colors w-10 h-[40px] sm:w-12 sm:h-12"
                           aria-label="Next testimonial"
                         >
-                          <ChevronRightIcon className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
+                          <ChevronRightIcon className="!w-5 !h-5 lg:!w-6 lg:!h-6 text-white" />
                         </Button>
                       </div>
                     </div>
@@ -167,7 +174,7 @@ export const HeroContentSection = (): JSX.Element => {
 
 
           {/* Pagination Dots */}
-          <div className="absolute bottom-6 sm:bottom-8 left-1/2 -translate-x-1/2 flex gap-2">
+          <div className="absolute bottom-6 sm:bottom-8 left-1/2 -translate-x-1/2 flex gap-2 z-10">
             {testimonials.map((_, index) => (
               <button
                 key={index}
@@ -182,14 +189,17 @@ export const HeroContentSection = (): JSX.Element => {
           </div>
         </div>
       </div>
-      <div className="absolute bottom-0 left-0 w-full h-[210px] z-0 pointer-events-none">
+
+      <div className="absolute bottom-0 left-0 w-full lg:h-[300px] h-[147px] z-0 pointer-events-none ">
         <Image
-          src="/bb.svg"
-          alt=""
+          src="/Rectangle 193.svg"
+          alt="bg overlay"
           fill
           className="object-cover"
         />
       </div>
+      
+
 
 
     </section>

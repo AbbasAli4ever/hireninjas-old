@@ -1,3 +1,4 @@
+"use client";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
@@ -23,23 +24,24 @@ const contactInfo = [
 ];
 
 const socialLinks = [
-  { src: "/link.svg", alt: "Social Link 1" },
-  { src: "/link-1.svg", alt: "Social Link 2" },
+  { src: "/link.svg", alt: "Social Link 1", link:"https://www.linkedin.com/showcase/hire-ninjas/" },
+  { src: "/link-1.svg", alt: "Social Link 2", link:"https://www.linkedin.com/showcase/hire-ninjas/" },
 ];
 
 export const FooterSection = () => {
   return (
     <footer className="relative w-full bg-style rounded-[20px] lg:rounded-[30px] overflow-hidden py-8 lg:py-12 px-6 lg:px-8">
       <div className="flex flex-col max-w-[1120px] mx-auto items-center gap-[16px] lg:gap-[22px]">
-        <Image className="w-[90px] lg:w-[122px] h-[35px] lg:h-12" alt="Company Logo" src="/image-2.png" width={122} height={48} />
+        <Image className="w-[90px] lg:w-[122px] h-[35px] lg:h-12" alt="Company Logo" src="/logo.svg" width={122} height={48} />
 
         <div className="flex flex-col items-center gap-4 lg:gap-6 w-full">
           <nav className="flex flex-wrap items-center justify-center gap-4 lg:gap-10">
             {navigationLinks.map((link, index) => (
               <Button
+                
                 key={index}
                 variant="ghost"
-                className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-[14px] lg:text-[22px] tracking-[0] leading-[20px] lg:leading-[30px] hover:bg-transparent hover:text-white/80 p-0 h-auto"
+                className="[font-family:'Satoshi-Bold',Helvetica] !cursor-pointer font-bold text-white text-[14px] lg:text-[22px] tracking-[0] leading-[20px] lg:leading-[30px] hover:bg-transparent hover:text-white/80 p-0 h-auto"
               >
                 {link.label}
               </Button>
@@ -58,9 +60,11 @@ export const FooterSection = () => {
               ))}
             </div>
 
-            <div className="flex items-center gap-2 lg:gap-0">
+            <div className="flex items-center gap-2 lg:gap-[10px] cursor-pointer">
               {socialLinks.map((social, index) => (
+              
                 <Button
+                 onClick={() => window.open(social.link, "_blank")}
                   key={index}
                   variant="ghost"
                   size="icon"
@@ -89,7 +93,7 @@ export const FooterSection = () => {
       </div>
 
       <Image
-        className="absolute left-1/2 -translate-x-1/2 bottom-0 w-full max-w-[1374px] h-auto hidden lg:block"
+        className="absolute left-1/2 -translate-x-1/2 bottom-0 w-full max-w-[1374px] h-auto hidden lg:block z-0 pointer-events-none"
         alt="Decorative footer pills"
         src="/650aacaf7a4c369432c24135-footer-img-pills-svg.svg"
         width={1374}

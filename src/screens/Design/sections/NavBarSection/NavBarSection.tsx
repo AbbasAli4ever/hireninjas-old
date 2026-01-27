@@ -9,7 +9,7 @@ export const NavBarSection=()=>{
     return(
         <>
             {/* NAV BAR */}
-            <header className="w-full bg-[#170206] fixed z-10">
+            <header className="w-full bg-[#170206] fixed z-20">
                 <div className="flex lg:px-[160px] px-[24px] py-[10px] justify-between items-center bg-[#170206] gap-auto z-100"> 
                     {/* LOGO */}
                     <div className="flex flex-row lg:max-w-[179px] w-full justify-between lg:items-start items-center lg:gap-[6px] shrink-0">

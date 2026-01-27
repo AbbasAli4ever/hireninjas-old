@@ -15,27 +15,42 @@ const faqData = [
   {
     id: "item-2",
     question: "How fast can I hire through HireNinja?",
-    answer: "",
+    answer: "You receive a shortlist of pre-vetted, role-ready candidates within 3-5 working days. We eliminate long hiring cycles so you never lose great talent to delays.",
   },
   {
     id: "item-3",
     question: "What makes HireNinja's talent different?",
-    answer: "",
+    answer: "Every candidate is carefully screened for skills, experience, and culture fit. We don’t send CVs in bulk, only highly qualified professionals who are ready to perform from day one.",
   },
   {
     id: "item-4",
     question: "Can I hire internationally without opening a local entity?",
-    answer: "",
+    answer: "Yes. HireNinja supports hiring in 150+ countries. We manage contracts, payroll, compliance, allowing you to hire globally without operational headaches.",
   },
   {
     id: "item-5",
     question: "What roles does HireNinja specialize in?",
-    answer: "",
+    answer: "We specialize in hiring for tech, SaaS, digital, marketing, and growth-focused roles, including engineering, AI & data, product, design, DevOps, and operations.",
   },
   {
     id: "item-6",
     question: "How does pricing work?",
-    answer: "",
+    answer: "There are no upfront fees or retainers. You only pay once you’ve selected a candidate and they officially join your team, making hiring completely risk-free.",
+  },
+  {
+    id: "item-7",
+    question: "How is HireNinja different from recruitment agencies?",
+    answer: "Unlike traditional providers, HireNinja combines precision hiring, dedicated human support, and fully managed systems. You get one partner, one point of contact, and a solution built for long-term growth, not just placements.",
+  },
+  {
+    id: "item-8",
+    question: "Will I get support after the hire?",
+    answer: "Absolutely. Every client gets a dedicated Hiring Manager and HR Partner to ensure smooth onboarding, performance alignment, and long-term success.",
+  },
+  {
+    id: "item-9",
+    question: "How do I get started?",
+    answer: "Simply share your requirements. We handle sourcing, screening, hiring, and compliance, so you can focus on scaling your business.",
   },
 ];
 
@@ -64,7 +79,10 @@ export const FAQSection = () => {
             value={faq.id}
             className="w-full border-none"
           >
-            <AccordionTrigger className="px-4 lg:px-6 py-2.5 lg:py-3 bg-[#f0f0f0] rounded-lg flex items-center justify-between w-full hover:no-underline data-[state=open]:bg-style data-[state=open]:text-white [&[data-state=open]>span]:text-white">
+            <AccordionTrigger className="px-4 lg:px-6 py-2.5 lg:py-3 bg-[#f0f0f0] rounded-lg flex items-center justify-between w-full hover:no-underline data-[state=open]:bg-style data-[state=open]:text-white [&[data-state=open]>span]:text-white 
+            data-[state=open]:rounded-none
+            data-[state=open]:rounded-t-lg
+            [&[data-state=open]_svg]:text-white">
               <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-style text-[14px] lg:text-base tracking-[0] leading-[18px] lg:leading-5 text-left data-[state=open]:text-white">
                 {faq.question}
               </span>

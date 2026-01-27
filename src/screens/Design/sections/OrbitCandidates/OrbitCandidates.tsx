@@ -30,7 +30,7 @@ const Orbit = ({
     <>
       {/* Mobile Orbit */}
       <motion.div
-        className="absolute inset-0 flex items-center justify-center z-20 pointer-events-none lg:hidden"
+        className="absolute inset-0 flex items-center justify-center z-0 pointer-events-none lg:hidden"
         animate={{ rotate: 360 }}
         transition={{
           repeat: Infinity,
@@ -69,7 +69,7 @@ const Orbit = ({
 
       {/* Desktop Orbit */}
       <motion.div
-        className="absolute inset-0 hidden lg:flex items-center justify-center z-20 pointer-events-none"
+        className="absolute inset-0 hidden lg:flex items-center justify-center z-0 pointer-events-none"
         animate={{ rotate: 360 }}
         transition={{
           repeat: Infinity,
@@ -111,7 +111,8 @@ const Orbit = ({
 
 const OrbitCandidates = () => {
   return (
-    <section className="relative flex items-center justify-center w-full h-[600px] lg:h-[1000px] bg-gradient-to-br from-pink-50 to-purple-50 overflow-hidden">
+    <>
+    <section className="relative flex items-center justify-center w-full h-[450px] lg:h-[1000px] bg-gradient-to-br from-pink-50 to-purple-50 overflow-hidden py-[20px]">
 
       {/* Radial Glow Background */}
       <div
@@ -125,26 +126,26 @@ const OrbitCandidates = () => {
       />
 
       {/* Outer Ring */}
-      <div className="absolute w-[360px] h-[360px] lg:w-[800px] lg:h-[800px] rounded-full border-[2px] border-pink-400/50 z-10" />
+      <div className="absolute w-[360px] h-[360px] lg:w-[800px] lg:h-[800px] rounded-full border-[2px] border-pink-400/50 z-0" />
       <Orbit radiusMobile={180} radiusDesktop={400} duration={30} items={users.slice(0, 5)} />
 
       {/* Inner Ring */}
-      <div className="absolute w-[255px] h-[255px] lg:w-[550px] lg:h-[550px] rounded-full border-[2px] border-pink-400/50 z-10" />
+      <div className="absolute w-[255px] h-[255px] lg:w-[550px] lg:h-[550px] rounded-full border-[2px] border-pink-400/50 z-0" />
       <Orbit radiusMobile={127.5} radiusDesktop={275} duration={20} items={users.slice(3, 7)} />
 
       {/* Center Content */}
-      <div className="relative z-30 text-center max-w-[230px] lg:max-w-md px-4">
-        <h1 className="text-[12px] lg:text-[36px] text-center font-bold text-gray-900 leading-[12px] lg:leading-[45px]">
+      <div className="relative z-0 text-center max-w-[230px] lg:max-w-md px-4">
+        <h1 className="text-[18px] lg:text-[36px] text-center font-bold text-gray-900 leading-[18px] lg:leading-[45px]">
           Stop Wasting  Time on <br className="block" />
           Unqualified Candidates 
         </h1>
 
-        <p className="mt-2 lg:mt-3 text-center text-gray-600 text-[9px] lg:text-[18px] leading-[10px] lg:leading-normal">
-          Start building high-performing teams with Hireniñas.
+        <p className="mt-2 lg:mt-3 text-center text-gray-600 text-[14px] lg:text-[18px] leading-[14px] lg:leading-normal">
+          Start building high-performing teams with Hireninjas.
           Let's build your team the smart way.
         </p>
 
-        <div className="mt-4 lg:mt-6 flex flex-col lg:flex-row items-center justify-center gap-2 lg:gap-4">
+        <div className="mt-4 lg:mt-6 lg:flex flex-col lg:flex-row items-center justify-center gap-2 lg:gap-4 hidden">
           <Button className="w-fit lg:w-auto h-[32px] lg:h-12 px-[15px] lg:px-[26px] py-[7px] lg:py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg flex items-center justify-center gap-2">
             <CalendarIcon className="w-[18px] lg:w-5 h-[18px] lg:h-5" />
             <span className="font-medium text-white text-[9px] lg:text-[14px]">
@@ -163,7 +164,33 @@ const OrbitCandidates = () => {
           </Button>
         </div>
       </div>
+      {/* Buttons outside the orbit */}
+      
+
     </section>
+    <section className="relative flex items-center justify-center w-full h-[200px] bg-gradient-to-br from-pink-50 to-purple-50 overflow-hidden">
+    <div className="min-w-[327px] absolute flex flex-col lg:flex-row items-center justify-center gap-4 z-0 lg:hidden ">
+        <div className="flex w-full lg:w-auto lg:flex-row flex-col gap-3">
+            <Button className="h-[44px] lg:h-12 px-[20px] lg:px-[26px] py-[12px] lg:py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg">
+              <CalendarIcon className="w-[18px] lg:w-5 h-[18px] lg:h-5" />
+              <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-[14px] lg:text-base tracking-[-0.28px] lg:tracking-[-0.32px] leading-4 whitespace-nowrap">
+                Hire Talent Now
+              </span>
+            </Button>
+
+            <Button
+              variant="outline"
+              className="group h-[44px] lg:h-12 px-[20px] lg:px-[26px] py-[12px] lg:py-3.5 border-[#170206] border-2 rounded-lg hover:bg-[#170206]">
+              <PhoneIcon className="w-[18px] lg:w-5 h-[18px] lg:h-5" />
+              <span className="font-satoshi font-bold text-black text-[14px] lg:text-base tracking-[-0.28px] lg:tracking-[-0.32px] leading-4 whitespace-nowrap group-hover:text-white transition-colors">
+                Talk to an Expert
+              </span>
+            </Button>
+            {/* <div className="h-16  w-full"></div> */}
+          </div>
+      </div>
+      </section>
+    </>
   );
 };
 
