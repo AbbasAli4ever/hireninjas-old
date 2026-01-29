@@ -100,7 +100,7 @@ export const SliderSection = () => {
                             <span className="font-satoshi text-[12px] lg:text-[17px] font-[700px] leading-normal text-[#333]">Designer</span>
                         </Badge>
                         <Badge className="inline-flex py-[6px] lg:py-[8px] px-[10px] lg:px-[14px] items-center gap-[6px] lg:gap-[8px] rounded-[555px] bg-[#EAD5E1] hover:bg-[#EAD5E1]">
-                            <Image src="/User.svg"
+                            <Image src="/user.svg"
                                 alt="Product Manager logo"
                                 width={22.1}
                                 height={20.8}
