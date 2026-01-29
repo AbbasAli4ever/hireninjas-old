@@ -9,6 +9,7 @@ const statsData = [
     value: 14,
     prefix:'',
     suffix:'+',
+    start:10,
     label: "Countries Covered",
     gradient:
       "bg-[linear-gradient(153deg,rgba(133,34,51,1)_0%,rgba(139,26,46,1)_100%)]",
@@ -21,6 +22,7 @@ const statsData = [
     value: 15,
     prefix:'K ',
     suffix:'+',
+    start:10,
     label: "Talent Network",
     gradient:
       "bg-[linear-gradient(153deg,rgba(133,34,51,1)_0%,rgba(139,26,46,1)_100%)]",
@@ -32,6 +34,7 @@ const statsData = [
     value: 1,
     prefix:'',
     suffix:'+',
+    start:0,
     label: "Years Of Excellence",
     gradient:
       "bg-[linear-gradient(153deg,rgba(133,34,51,1)_0%,rgba(139,26,46,1)_100%)]",
@@ -42,6 +45,7 @@ const statsData = [
   {
     id: 4,
     value: 1445,
+    start:1000,
     prefix:'$',
     suffix:'+',
     label: "Successful Placements",
@@ -54,6 +58,7 @@ const statsData = [
     id: 5,
     value: 1,
     prefix:'',
+    start:0,
     suffix:'DAYS',
     label: "Avg. Hiring Time",
     gradient:
@@ -126,7 +131,7 @@ export const WhyChooseUsSection = () => {
                 <span className={`font-satoshi font-bold text-white text-[35px] lg:text-[44px] leading-[52px] whitespace-nowrap tabular-nums ${trackingMap[stat.id] ?? "tracking-[0px]"}`}>
                   <span>{stat.prefix}</span>
                   <NumberFlow
-                    value={animateNumbers ? stat.value : 0}
+                    value={animateNumbers ? stat.value : stat.start}
                     format={{ notation: "standard" }}
                     willChange={true}
                     transformTiming={{ duration: 1000 }}
@@ -147,7 +152,6 @@ export const WhyChooseUsSection = () => {
   );
 };
 
-// import { Card, CardContent } from "@/components/ui/card";
 
 // const statsData = [
 //   {

@@ -1,3 +1,4 @@
+"use client";
 import Image from "next/image";
 import { CalendarIcon, PhoneIcon } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
@@ -51,7 +52,7 @@ const chatMessages = [
 
 export const FeaturesHighlightSection = () => {
   return (
-    <section className="flex flex-col max-w-[1540px] mx-auto items-center lg:pt-[100px] pt-[50px] pb-2.5 px-0 relative bg-white">
+    <section id="ourservice" className="flex flex-col max-w-[1540px] mx-auto items-center lg:pt-[100px] pt-[50px] pb-2.5 px-0 relative bg-white">
       <div className="flex-col items-start gap-4 lg:px-40 px-[23px] py-0 self-stretch w-full flex-[0_0_auto] flex relative">
         <h2 className="relative self-stretch mt-[-1.00px] font-dela font-normal text-style text-[20px] lg:text-[40px]  tracking-[-0.20px] lg:tracking-[-0.40px] lg:leading-[44px] leading-[22px]">
           What We Do
@@ -147,7 +148,8 @@ export const FeaturesHighlightSection = () => {
                   </div>
 
                   <div className="flex w-full lg:w-auto lg:flex-row flex-col gap-3">
-                    <Button className="h-12 px-[26px] py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg ">
+                    <Button className="h-12 px-[26px] py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg "
+                    onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")}>
                       <CalendarIcon className="w-5 h-5" />
                       <span className="[font-family:'Satoshi-Bold',Helvetica] font-medium text-white text-base tracking-[-0.32px] leading-4 whitespace-nowrap">
                         Hire Talent Now
@@ -156,6 +158,7 @@ export const FeaturesHighlightSection = () => {
 
                     <Button
                       variant="outline"
+                      onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")}
                       className="group h-12 px-[26px] py-3.5 border-[#170206] border-2 rounded-lg hover:bg-[#170206]">
                       {/* <PhoneIcon className="w-5 h-5" /> */}
                       <span className="font-satoshi font-medium text-black text-base tracking-[-0.32px] leading-4 whitespace-nowrap group-hover:text-white transition-colors">
@@ -288,7 +291,8 @@ export const FeaturesHighlightSection = () => {
                     ))}
                   </ul>
 
-                   <Button className="h-12 lg:w-fit w-full px-[26px] py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg flex items-center gap-2">
+                   <Button onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")}
+                    className="h-12 lg:w-fit w-full px-[26px] py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg flex items-center gap-2">
                     <CalendarIcon className="w-5 h-5" />
                     <span className="font-medium text-white text-[13px]">
                       Hire Talent Now
@@ -327,13 +331,13 @@ export const FeaturesHighlightSection = () => {
             <TabsContent value="payroll" className="mt-[58px]">
               <div className="flex lg:flex-row flex-col w-full max-w-[1120px] mx-auto items-center justify-between gap-8 px-[23px] lg:px-0">
                 {/* LEFT IMAGE */}
-                <div className="relative w-full max-w-[586.1px] lg:h-[461px] h-[343px]">
+                <div className="relative w-full max-w-[537.1px] lg:h-[461px] h-[282px]">
                   <Card className="h-full overflow-hidden ">
                     <Image
-                      src="/tab-3.svg"
+                      src="/image.png"
                       alt="Payroll and EOR"
                       fill
-                      className="object-cover lg:rounded-[20px] rounded-[13px]"
+                      className="object-contain lg:rounded-[20px] rounded-[13px]"
                     />
                   </Card>
                 </div>
@@ -372,7 +376,7 @@ export const FeaturesHighlightSection = () => {
                   </h3>
 
 
-                  <Button className="h-12 lg:w-fit w-full px-[26px] py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg flex items-center gap-2">
+                  <Button onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")} className="h-12 lg:w-fit w-full px-[26px] py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg flex items-center gap-2">
                     <CalendarIcon className="w-5 h-5" />
                     <span className="font-medium text-white text-[13px]">
                       Hire Talent Now

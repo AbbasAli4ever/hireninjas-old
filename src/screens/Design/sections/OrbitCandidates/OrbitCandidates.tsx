@@ -132,6 +132,13 @@ const OrbitCandidates = () => {
       {/* Inner Ring */}
       <div className="absolute w-[255px] h-[255px] lg:w-[550px] lg:h-[550px] rounded-full border-[2px] border-pink-400/50 z-0" />
       <Orbit radiusMobile={127.5} radiusDesktop={275} duration={20} items={users.slice(3, 7)} />
+      <div
+        className="pointer-events-none absolute bottom-0 left-0 z-10 w-full lg:h-[300px] h-[150px]"
+        style={{
+          background: "linear-gradient(to top, rgba(255,255,255,1) 0%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 100%)",
+        }}
+      />
+
 
       {/* Center Content */}
       <div className="relative z-0 text-center max-w-[230px] lg:max-w-md px-4">
@@ -146,7 +153,7 @@ const OrbitCandidates = () => {
         </p>
 
         <div className="mt-4 lg:mt-6 lg:flex flex-col lg:flex-row items-center justify-center gap-2 lg:gap-4 hidden">
-          <Button className="w-fit lg:w-auto h-[32px] lg:h-12 px-[15px] lg:px-[26px] py-[7px] lg:py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg flex items-center justify-center gap-2">
+          <Button onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")} className="w-fit lg:w-auto h-[32px] lg:h-12 px-[15px] lg:px-[26px] py-[7px] lg:py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg flex items-center justify-center gap-2">
             <CalendarIcon className="w-[18px] lg:w-5 h-[18px] lg:h-5" />
             <span className="font-medium text-white text-[9px] lg:text-[14px]">
               Hire Talent Now
@@ -154,6 +161,7 @@ const OrbitCandidates = () => {
           </Button>
 
           <Button
+          onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")}
             variant="outline"
             className="w-fit lg:w-auto h-[32px] lg:h-12 px-[15px] lg:px-[26px] py-[7px] lg:py-3.5 border-[#170206] border-2 rounded-lg hover:bg-[#170206] hover:text-white flex items-center justify-center gap-2"
           >
@@ -164,14 +172,14 @@ const OrbitCandidates = () => {
           </Button>
         </div>
       </div>
-      {/* Buttons outside the orbit */}
+      
       
 
     </section>
-    <section className="relative flex items-center justify-center w-full h-[200px] bg-gradient-to-br from-pink-50 to-purple-50 overflow-hidden">
+    <section className="relative flex items-center justify-center w-full h-[200px] overflow-hidden lg:hidden">
     <div className="min-w-[327px] absolute flex flex-col lg:flex-row items-center justify-center gap-4 z-0 lg:hidden ">
         <div className="flex w-full lg:w-auto lg:flex-row flex-col gap-3">
-            <Button className="h-[44px] lg:h-12 px-[20px] lg:px-[26px] py-[12px] lg:py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg">
+            <Button onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")} className="h-[44px] lg:h-12 px-[20px] lg:px-[26px] py-[12px] lg:py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg">
               <CalendarIcon className="w-[18px] lg:w-5 h-[18px] lg:h-5" />
               <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-[14px] lg:text-base tracking-[-0.28px] lg:tracking-[-0.32px] leading-4 whitespace-nowrap">
                 Hire Talent Now
@@ -179,6 +187,7 @@ const OrbitCandidates = () => {
             </Button>
 
             <Button
+            onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")}
               variant="outline"
               className="group h-[44px] lg:h-12 px-[20px] lg:px-[26px] py-[12px] lg:py-3.5 border-[#170206] border-2 rounded-lg hover:bg-[#170206]">
               <PhoneIcon className="w-[18px] lg:w-5 h-[18px] lg:h-5" />
@@ -186,7 +195,6 @@ const OrbitCandidates = () => {
                 Talk to an Expert
               </span>
             </Button>
-            {/* <div className="h-16  w-full"></div> */}
           </div>
       </div>
       </section>

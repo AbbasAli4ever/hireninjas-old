@@ -60,7 +60,7 @@ const featureCardsRow2 = [
 
 export const HowItWorksSection = ()=> {
   return (
-    <section className="relative flex flex-col max-w-[1440px] mx-auto gap-12 lg:px-[115px] lg:py-[100px] bg-[white]">
+    <section id="whyus" className="relative flex flex-col max-w-[1440px] mx-auto gap-12 lg:px-[115px] lg:py-[100px] bg-[white]">
       <div className="lg:items-center justify-center gap-6 self-stretch w-full flex lg:flex-row flex-col relative lg:px-0 px-[24px]">
         <div className="relative flex-1">
           <h2 className="font-dela font-normal text-[20px] lg:text-[40px] tracking-[-0.20px] lg:tracking-[-0.40px] leading-[22px] lg:leading-[44px]">

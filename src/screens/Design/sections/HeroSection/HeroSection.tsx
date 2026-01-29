@@ -1,3 +1,4 @@
+"use client";
 import Image from "next/image";
 import { CalendarIcon, PhoneIcon } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
@@ -5,7 +6,7 @@ import { Button } from "@/components/ui/button";
 
 export const HeroSection = ()=> {
   return (
-    <section className="relative lg:max-w-[1440px] mx-auto min-h-[600px] lg:min-h-[888px] bg-white overflow-hidden z-0">
+    <section id="about" className="relative lg:max-w-[1440px] mx-auto min-h-screen bg-white overflow-hidden z-0">
         <Image
             src="/Ellipse 7.svg"
             alt=""
@@ -40,7 +41,7 @@ export const HeroSection = ()=> {
                         </span>
                       </h1>
 
-                      <h2 className="w-full mt-[-4px] lg:mt-0 font-dela font-normal text-style text-[28px] lg:text-[40px] tracking-[-0.56px] lg:tracking-[-0.8px] leading-[32px] lg:leading-[40px]">
+                      <h2 className="w-full mt-[-4px] lg:mt-0 font-dela font-normal text-style text-[28px] lg:text-[40px] tracking-[-0.56px] lg:tracking-[-0.8px] leading-[40px] lg:leading-[55px]">
                         For High-Growth
                       </h2>
                     </div>
@@ -55,7 +56,7 @@ export const HeroSection = ()=> {
                 </p>
               </div>
               <div className="flex w-full lg:w-auto lg:flex-row flex-col gap-3">
-                <Button className="h-[44px] lg:h-12 px-[20px] lg:px-[26px] py-[12px] lg:py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg">
+                <Button onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")} className="h-[44px] lg:h-12 px-[20px] lg:px-[26px] py-[12px] lg:py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg">
                   <CalendarIcon className="w-[18px] lg:w-5 h-[18px] lg:h-5" />
                   <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-[14px] lg:text-base tracking-[-0.28px] lg:tracking-[-0.32px] leading-4 whitespace-nowrap">
                     Hire Talent Now
@@ -63,6 +64,7 @@ export const HeroSection = ()=> {
                 </Button>
 
                 <Button
+                onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")}
                   variant="outline"
                   className="group h-[44px] lg:h-12 px-[20px] lg:px-[26px] py-[12px] lg:py-3.5 border-[#170206] border-2 rounded-lg hover:bg-[#170206]">
                   <PhoneIcon className="w-[18px] lg:w-5 h-[18px] lg:h-5" />

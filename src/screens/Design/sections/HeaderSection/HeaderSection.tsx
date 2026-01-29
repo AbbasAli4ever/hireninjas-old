@@ -1,3 +1,4 @@
+"use client";
 import Image from "next/image";
 import { CalendarIcon, PhoneIcon } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
@@ -78,7 +79,7 @@ export const HeaderSection = (): JSX.Element => {
         </div>
 
         <div className="inline-flex items-center gap-2">
-          <Button className="h-12 px-[26px] py-3.5 bg-[#bf344e] hover:bg-[#a02d42] rounded-lg">
+          <Button onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")} className="h-12 px-[26px] py-3.5 bg-[#bf344e] hover:bg-[#a02d42] rounded-lg">
             <CalendarIcon className="w-5 h-5" />
             <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-base tracking-[-0.32px] leading-4 whitespace-nowrap">
               Hire Talent Now
@@ -86,6 +87,7 @@ export const HeaderSection = (): JSX.Element => {
           </Button>
 
           <Button
+          onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")}
             variant="outline"
             className="h-12 px-[26px] py-3.5 border-[#170206] border-2 rounded-lg hover:bg-[#170206] hover:text-white"
           >

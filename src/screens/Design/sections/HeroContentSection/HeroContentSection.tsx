@@ -89,7 +89,7 @@ export const HeroContentSection = (): JSX.Element => {
                   <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center max-w-6xl mx-auto">
                   
                     {/* Image Section */}
-                    <div className="relative w-full h-[300px] sm:h-[400px] lg:h-[500px] rounded-lg overflow-hidden order-2 lg:order-1 self-start lg:self-start lg:mt-8">
+                    <div className="relative w-full h-[333px] sm:h-[400px] lg:h-[500px] rounded-lg overflow-hidden order-2 lg:order-1 self-start lg:self-start lg:mt-8">
                       
                       <Image
                         src={testimonial.image}
@@ -141,7 +141,7 @@ export const HeroContentSection = (): JSX.Element => {
                           />
                         </div>
                       </div>
-                      <div className="absolute lg:bottom-[31px] bottom-[-45px] w-full flex justify-center lg:justify-start gap-4 lg:gap-[56px] mb-16 sm:mb-20 z-10 ">
+                      <div className="absolute lg:bottom-[31px] bottom-[0px] w-full flex justify-center lg:justify-start gap-4 lg:gap-[56px] mb-16 sm:mb-20 z-10 ">
                         <Button
                           variant="outline"
                           size="icon"
@@ -190,14 +190,21 @@ export const HeroContentSection = (): JSX.Element => {
         </div>
       </div>
 
-      <div className="absolute bottom-0 left-0 w-full lg:h-[300px] h-[147px] z-0 pointer-events-none ">
+      {/* <div className="absolute bottom-0 left-0 w-full lg:h-[300px] h-[147px] z-0 pointer-events-none ">
         <Image
           src="/Rectangle 193.svg"
           alt="bg overlay"
           fill
           className="object-cover"
         />
-      </div>
+      </div> */}
+      <div
+      className="absolute bottom-0 left-0 w-full lg:h-[400px] h-[168px] z-0 pointer-events-none"
+      style={{
+        background: "linear-gradient(to top, #A02137 0%, #5c0917 50%, rgba(92, 9, 23, 0) 100%)",
+      }}
+/>
+
       
 
 

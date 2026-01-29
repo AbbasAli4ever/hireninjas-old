@@ -1,3 +1,4 @@
+"use client";
 import Image from "next/image";
 import { Badge } from "@/components/ui/badge";
 import { CalendarIcon, PhoneIcon } from "lucide-react";
@@ -92,7 +93,7 @@ export const TestimonialsSection = (): JSX.Element => {
           ))}
         </div>
         <div className="flex w-full justify-end">
-          <Button className="h-[44px] lg:h-12 px-[20px] lg:px-[26px] py-[12px] lg:py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg">
+          <Button onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")} className="h-[44px] lg:h-12 px-[20px] lg:px-[26px] py-[12px] lg:py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg">
             <CalendarIcon className="w-[18px] lg:w-5 h-[18px] lg:h-5" />
             <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-[14px] lg:text-base tracking-[-0.28px] lg:tracking-[-0.32px] leading-4 whitespace-nowrap">
               Hire Talent Now

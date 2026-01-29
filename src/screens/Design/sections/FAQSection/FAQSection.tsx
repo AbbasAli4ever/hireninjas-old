@@ -56,7 +56,7 @@ const faqData = [
 
 export const FAQSection = () => {
   return (
-    <section className="flex flex-col w-full max-w-[1121px] mx-auto items-start gap-6 lg:gap-12 p-6 lg:p-12 relative bg-[white] rounded-[20px] lg:rounded-[30px]">
+    <section id="faq" className="flex flex-col w-full max-w-[1121px] mx-auto items-start gap-6 lg:gap-12 p-6 lg:px-12 lg:py-[90px] relative bg-[white] rounded-[20px] lg:rounded-[30px]">
       <header className="inline-flex flex-col items-start gap-2 lg:gap-4 relative">
         <h2 className="relative w-fit [font-family:'Dela_Gothic_One',Helvetica] font-normal text-style text-[28px] lg:text-[40px] tracking-[-0.28px] lg:tracking-[-0.40px] leading-[32px] lg:leading-[44px]">
           FAQ&apos;s

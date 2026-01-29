@@ -97,7 +97,7 @@ module.exports = {
         "accordion-up": "accordion-up 0.2s ease-out",
         'marquee-vertical': 'marqueeVertical 8s linear infinite',
         "scroll": 'scroll 40s linear infinite',
-        "scroll-reverse": 'scroll 40s linear infinite reverse',
+        "scroll-reverse": 'scroll 15s linear infinite reverse',
       },
     },
     container: { center: true, padding: "2rem", screens: { "2xl": "1400px" } },
