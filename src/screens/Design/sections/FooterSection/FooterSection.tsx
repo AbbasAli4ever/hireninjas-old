@@ -40,7 +40,7 @@ export const FooterSection = () => {
         <div className="flex flex-col items-center gap-4 lg:gap-6 w-full">
           <nav className="flex flex-wrap items-center justify-center gap-4 lg:gap-10">
             {navigationLinks.map((link, index) => (
-              <Link href={link.url}>
+              <Link key={index} href={link.url}>
               <Button
                 key={index}
                 variant="ghost"
@@ -54,7 +54,7 @@ export const FooterSection = () => {
           <div className="flex flex-col lg:flex-row items-center gap-3 lg:gap-4 w-full lg:w-auto">
             <div className="flex flex-col lg:flex-row items-center gap-3 lg:gap-4">
               {contactInfo.map((contact, index) => (
-                <Link href={contact.url} target="_blank">
+                <Link key={index} href={contact.url} target="_blank">
                 <div key={index} className="inline-flex items-center gap-2">
                   <Image className="w-[18px] lg:w-5 h-[18px] lg:h-5" alt={contact.alt} src={contact.icon} width={20} height={20} />
                   <span className="[font-family:'Satoshi-Bold',Helvetica] font-bold text-white text-[14px] lg:text-base tracking-[0] leading-4">
