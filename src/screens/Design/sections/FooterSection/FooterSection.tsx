@@ -5,10 +5,10 @@ import { Separator } from "@/components/ui/separator";
 import Link from "next/link";
 
 const navigationLinks = [
-  { label: "About", url:"#about" },
-  { label: "Why Us", url:"#whyus" },
-  { label: "Our Service", url:"#ourservice" },
-  { label: "Support", url:"#support" },
+  { label: "About", url:"/#about" },
+  { label: "Why Us", url:"/#whyus" },
+  { label: "Our Service", url:"/#ourservice" },
+  { label: "Support", url:"/#support" },
 ];
 
 const contactInfo = [
@@ -90,7 +90,10 @@ export const FooterSection = () => {
             </p>
 
             <p className="[font-family:'Satoshi-Regular',Helvetica] font-normal text-white text-[12px] lg:text-sm text-center lg:text-right tracking-[0] leading-[20px] lg:leading-[26px]">
-              Privacy Policy&nbsp;&nbsp;&nbsp;&nbsp;Terms &amp; Conditions
+              <Link href="/privacy-policy" className="hover:underline cursor-pointer">
+                Privacy Policy
+              </Link>
+              &nbsp;&nbsp;&nbsp;&nbsp;Terms &amp; Conditions
             </p>
           </div>
         </div>

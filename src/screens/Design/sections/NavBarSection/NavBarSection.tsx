@@ -91,10 +91,10 @@ export const NavBarSection=()=>{
                     </div>
                     {/* OPTIONS */}
                     <div className="lg:flex flex-row gap-[32px] items-center hidden">
-                        <Link href="#about" className="text-[#FFFFFF] font-satoshi text-[16px] font-[700px] leading-normal tracking-[-0.32px]">Home</Link>
-                        <Link href="#whyus" className="text-[#FFFFFF] font-satoshi text-[16px] font-[700px] leading-normal tracking-[-0.32px]">Why Us</Link>
-                        <Link href="#ourservice" className="text-[#FFFFFF] font-satoshi text-[16px] font-[700px] leading-normal tracking-[-0.32px]">Our Service</Link>
-                        <Link href="#faq" className="text-[#FFFFFF] font-satoshi text-[16px] font-[700px] leading-normal tracking-[-0.32px]">FAQ</Link>
+                        <Link href="/#about" className="text-[#FFFFFF] font-satoshi text-[16px] font-[700px] leading-normal tracking-[-0.32px]">Home</Link>
+                        <Link href="/#whyus" className="text-[#FFFFFF] font-satoshi text-[16px] font-[700px] leading-normal tracking-[-0.32px]">Why Us</Link>
+                        <Link href="/#ourservice" className="text-[#FFFFFF] font-satoshi text-[16px] font-[700px] leading-normal tracking-[-0.32px]">Our Service</Link>
+                        <Link href="/#faq" className="text-[#FFFFFF] font-satoshi text-[16px] font-[700px] leading-normal tracking-[-0.32px]">FAQ</Link>
                     </div>
                     {/* BUTTON */}
                     <div className="p-[1px] rounded-[8px] bg-[radial-gradient(120%_120%_at_top_left,#FFFFFFCC_0%,#FFFFFF4D_40%,#FFFFFF2B_70%,#FFFFFF00_75%)] lg:block hidden">
@@ -135,7 +135,7 @@ export const NavBarSection=()=>{
                         <Link href="#ourservice" onClick={() => setOpen(false)} className="text-[#FFFFFF] font-satoshi text-[16px] font-[700px] leading-normal tracking-[-0.32px] bg-[#BF344E]/30 p-[10px] rounded-[8px]">Our Service</Link>
                         <Link href="#faq" onClick={() => setOpen(false)} className="text-[#FFFFFF] font-satoshi text-[16px] font-[700px] leading-normal tracking-[-0.32px] bg-[#BF344E]/30 p-[10px] rounded-[8px]">FAQ</Link> */}
                         <Link
-                            href="#about"
+                            href="/#about"
                             onClick={() => setOpen(false)}
                             className={getMobileLinkClass("about")}
                             >
@@ -143,7 +143,7 @@ export const NavBarSection=()=>{
                         </Link>
 
                         <Link
-                            href="#whyus"
+                            href="/#whyus"
                             onClick={() => setOpen(false)}
                             className={getMobileLinkClass("whyus")}
                             >
@@ -151,7 +151,7 @@ export const NavBarSection=()=>{
                         </Link>
 
                         <Link
-                            href="#ourservice"
+                            href="/#ourservice"
                             onClick={() => setOpen(false)}
                             className={getMobileLinkClass("ourservice")}
                             >
@@ -159,7 +159,7 @@ export const NavBarSection=()=>{
                         </Link>
 
                         <Link
-                            href="#faq"
+                            href="/#faq"
                             onClick={() => setOpen(false)}
                             className={getMobileLinkClass("faq")}
                             >
