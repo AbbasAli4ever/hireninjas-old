@@ -33,7 +33,7 @@ const featureCards = [
 
 export const HeroBannerSection = ()=> {
   return (
-    <section className="relative w-full bg-white py-[50px] lg:py-[100px]">
+    <section className="relative w-full bg-white py-[50px] lg:py-[100px] overflow-hidden">
       <Image
         className="absolute inset-0 w-full h-full object-cover"
         alt="Background"

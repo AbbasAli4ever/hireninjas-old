@@ -110,11 +110,24 @@ export const WhyChooseUsSection = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.5 }}
             transition={{ duration: 0.8, delay: index * 0.2 }}
-            className="flex-1 min-w-[200px]"
+            className="flex-1 
+            lg:min-h-[141px]
+            min-h-[150px]
+            min-w-[159px]
+            sm:min-w-[170px]
+            md:min-w-[185px]
+            lg:min-w-[200px]"
           >
           <Card
             key={stat.id}
-            className={`${stat.gradient} ${stat.shadow} relative flex flex-col items-start gap-2 p-6 flex-1 min-w-[200px] rounded-2xl overflow-hidden border-0`}
+            className={`${stat.gradient} ${stat.shadow} relative flex flex-col items-start gap-2 p-6 flex-1
+
+            lg:min-h-[141px]
+            min-h-[150px]
+            min-w-[159px]
+            sm:min-w-[170px]
+            md:min-w-[185px]
+            lg:min-w-[200px] rounded-2xl overflow-hidden border-0`}
           >
 
             <div

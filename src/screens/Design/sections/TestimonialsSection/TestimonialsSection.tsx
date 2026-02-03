@@ -23,9 +23,9 @@ const solutions = [
 
 
 
-export const TestimonialsSection = (): JSX.Element => {
+export const TestimonialsSection = ()=> {
   return (
-    <section className="flex flex-col lg:flex-row justify-center max-w-[1440px] mx-auto gap-[20px] lg:gap-[23px] px-[24px] lg:px-[40px] pb-[60px] lg:pb-[150px] pt-[40px] lg:pt-[87px]">
+    <section className="flex flex-col lg:flex-row justify-center max-w-[1440px] mx-auto gap-[20px] lg:gap-[23px] px-[24px] lg:px-[40px] pb-[60px] lg:pb-[150px] pt-[40px] lg:pt-[87px] overflow-hidden">
       
       <motion.div
         initial={{ opacity: 0, x: -100 }}
