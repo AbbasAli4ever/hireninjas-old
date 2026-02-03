@@ -6,14 +6,14 @@ import { Button } from "@/components/ui/button";
 
 export const HeroSection = ()=> {
   return (
-    <section id="about" className="relative lg:max-w-[1440px] mx-auto min-h-screen bg-white overflow-hidden z-0">
+    <section id="about" className="flex relative lg:max-w-[1440px] mx-auto h-screen bg-white overflow-hidden z-0 items-center">
         <Image
             src="/Ellipse 7.svg"
             alt=""
             width={418}
             height={515}
             priority
-            className="object-contain absolute top-[194px] left-[287px] lg:block hidden"
+            className="object-contain absolute top-[194px] left-[267px] lg:block hidden"
         />
         <Image
             src="/Ellipse 6.svg"
@@ -23,8 +23,8 @@ export const HeroSection = ()=> {
             priority
             className="object-contain absolute top-[258px] lg:block hidden"
         />
-        <div className="flex lg:flex-row flex-col relative justify-between items-center lg:mt-[120px] lg:ml-[120px] lg:mr-[40px] mx-[24px]">
-          <div className="flex flex-col lg:max-w-[532px] items-start gap-6 lg:gap-8 mt-[74px] lg:mt-0 w-full lg:w-auto">
+        <div className="flex lg:flex-row flex-col relative justify-between items-center lg:ml-[120px] lg:mr-[40px] mx-[24px]">
+          <div className="flex flex-col lg:max-w-[532px] items-start gap-6 lg:gap-8 lg:mt-0 w-full lg:w-auto">
             <div className="flex flex-col items-start gap-[16px] lg:gap-4 w-full">
               <Badge className="mt-[10px] inline-flex items-center justify-center gap-2.5 px-[16px] lg:px-[20px] py-[8px] lg:py-[10px] bg-[#f9e4d1] rounded-[555px] border-2 border-solid border-[#e27f2433] hover:bg-[#f9e4d1]">
                 <span className="text-[#E38025] font-satoshi text-[12px] lg:text-[16px] font-bold uppercase leading-none">EVERY HIRE A IS NINJAS MOVE</span>

@@ -33,7 +33,7 @@ const socialLinks = [
 
 export const FooterSection = () => {
   return (
-    <footer className="lg:max-w-[1440px] w-auto lg:mx-auto mx-[12px] relative bg-style rounded-[20px] lg:rounded-[30px] overflow-hidden py-8 lg:py-12 px-6 lg:px-8 mb-[21px] lg:mb-[62px]">
+    <footer className="xl:max-w-[1400px] lg:max-w-[1000px] w-auto lg:mx-auto mx-[12px] relative bg-style rounded-[20px] lg:rounded-[30px] overflow-hidden py-8 lg:py-12 px-6 lg:px-8 mb-[21px] lg:mb-[62px]">
       <div className="flex flex-col max-w-[1120px] mx-auto items-center gap-[16px] lg:gap-[22px]">
         <Image className="w-[90px] lg:w-[122px] h-[35px] lg:h-12" alt="Company Logo" src="/logo.svg" width={122} height={48} />
 
@@ -92,8 +92,9 @@ export const FooterSection = () => {
             <p className="[font-family:'Satoshi-Regular',Helvetica] font-normal text-white text-[12px] lg:text-sm text-center lg:text-right tracking-[0] leading-[20px] lg:leading-[26px]">
               <Link href="/privacy-policy" className="hover:underline cursor-pointer">
                 Privacy Policy
-              </Link>
-              &nbsp;&nbsp;&nbsp;&nbsp;Terms &amp; Conditions
+              </Link >
+              <Link href="/terms-and-conditions" >
+              &nbsp;&nbsp;&nbsp;&nbsp;Terms &amp; Conditions</Link>
             </p>
           </div>
         </div>

@@ -60,7 +60,7 @@ const featureCardsRow2 = [
 
 export const HowItWorksSection = ()=> {
   return (
-    <section id="whyus" className="relative flex flex-col max-w-[1440px] mx-auto gap-12 lg:px-[115px] lg:py-[100px] bg-[white]">
+    <section id="whyus" className="relative flex flex-col max-w-[1440px] mx-auto gap-12 lg:px-[115px] lg:py-[100px] bg-[white] overflow-hidden">
       <div className="lg:items-center justify-center gap-6 self-stretch w-full flex lg:flex-row flex-col relative lg:px-0 px-[24px]">
         <div className="relative flex-1">
           <h2 className="font-dela font-normal text-[20px] lg:text-[40px] tracking-[-0.20px] lg:tracking-[-0.40px] leading-[22px] lg:leading-[44px]">
@@ -75,9 +75,9 @@ export const HowItWorksSection = ()=> {
         </div>
       </div>
 
-      <div className="lg:block hidden absolute top-[407px] left-[-142px] w-[1802px] h-[424px] rounded-[901px/212px] blur-[62.48px] [background:radial-gradient(50%_50%_at_50%_50%,rgba(178,40,201,1)_0%,rgba(178,40,201,0)_100%)] opacity-10 pointer-events-none" />
+      <div className="lg:block hidden absolute top-[407px] left-[-142px] lg:w-[1802px] h-[424px] rounded-[901px/212px] blur-[62.48px] [background:radial-gradient(50%_50%_at_50%_50%,rgba(178,40,201,1)_0%,rgba(178,40,201,0)_100%)] opacity-10 pointer-events-none" />
 
-      <div className="lg:block hidden absolute top-[364px] left-[522px] w-[628px] h-[382px] rounded-[314px/191px] opacity-10 blur-[62.48px] [background:radial-gradient(50%_50%_at_50%_50%,rgba(227,128,37,1)_0%,rgba(229,68,114,0)_100%)] pointer-events-none" />
+      <div className="lg:block hidden absolute top-[364px] left-[522px] lg:w-[628px] h-[382px] rounded-[314px/191px] opacity-10 blur-[62.48px] [background:radial-gradient(50%_50%_at_50%_50%,rgba(227,128,37,1)_0%,rgba(229,68,114,0)_100%)] pointer-events-none" />
 
       <div className="flex flex-col items-start gap-6 relative self-stretch w-full lg:px-0 px-[24px]">
         <div className="lg:grid lg:grid-cols-3 gap-6 w-full flex flex-col">
