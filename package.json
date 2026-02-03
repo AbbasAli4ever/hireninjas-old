@@ -4,7 +4,7 @@
   "private": true,
   "description": "A Next.js project converted from React/Vite using Shadcn UI library",
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev", 
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
