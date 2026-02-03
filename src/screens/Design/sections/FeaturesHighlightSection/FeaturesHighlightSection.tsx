@@ -4,6 +4,7 @@ import { CalendarIcon, PhoneIcon } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { motion } from 'framer-motion';
 import {
   Tabs,
   TabsContent,
@@ -105,6 +106,12 @@ export const FeaturesHighlightSection = () => {
 
             <TabsContent value="global-talent" className="mt-[58px]">
               <div className="flex lg:flex-row flex-col w-full max-w-[1120px] mx-auto items-start justify-between gap-8 ">
+                <motion.div
+                  initial={{ opacity: 0, x: -50 }}      
+                  whileInView={{ opacity: 1, x: 0 }}    
+                  viewport={{ once: true, amount: 0.5 }} 
+                  transition={{ duration: 1 }}        
+                >
                 <div className="flex flex-col w-full max-w-[509px] items-start gap-8 lg:px-0 px-[20px] lg:pt-[50px]">
                   <div className="flex flex-col items-start gap-2 w-full ">
                     <h3 className="w-full text-[18px] lg:text-[28px] leading-[20.5px] lg:leading-8 font-satoshi font-bold tracking-[0]">
@@ -166,9 +173,17 @@ export const FeaturesHighlightSection = () => {
                       </span>
                     </Button>
                   </div>
-                </div>
-
+                </div></motion.div>
+                
+                
                 <div className="relative w-full max-w-[586.1px] lg:h-[461px] h-[260px] lg:mx-0 mx-[23px] ">
+                  <motion.div
+                      initial={{ opacity: 0, y: -50 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true, amount: 0.5 }}
+                      transition={{ duration: 1.5 }}
+                      className="absolute top-0 left-0 lg:w-[267px] lg:h-[461px] w-[155px] h-[295px]"
+                    >
                   <Card className="absolute top-0 left-0 lg:w-[267px] lg:h-[461px] w-[155px] h-[295px] bg-neutral-10 lg:rounded-[20.57px] rounded-[13.158px] overflow-hidden border-[0.86px] border-solid border-[#ececec] shadow-[3.43px_3.43px_47.99px_#00000014]">
                     <CardContent className="p-0  h-full flex lg:items-center">
                       <div className="lg:mt-[0.3px] mt-[19.9px] h-[397.86px] lg:ml-[20.6px] mx-[10px] w-[225.41px] relative overflow-hidden">
@@ -218,8 +233,15 @@ export const FeaturesHighlightSection = () => {
                         ))}
                       </div>
                     </CardContent>
-                  </Card>
+                  </Card></motion.div>
 
+                  <motion.div
+                      initial={{ opacity: 0, y: 50 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true, amount: 0.5 }}
+                      transition={{ duration: 1.5 }}
+                      className="absolute top-0 left-0 lg:w-[267px] lg:h-[461px] w-[155px] h-[295px]"
+                    >
                   <Card className="absolute top-0 lg:left-72 left-[170px] lg:w-[298px] lg:h-[461px] h-[295px] w-[160px] bg-neutral-40 rounded-[20.57px] overflow-hidden">
                     <CardContent className="p-0 relative h-full">
                       <Image
@@ -251,13 +273,19 @@ export const FeaturesHighlightSection = () => {
                         </div>
                       </div>
                     </CardContent>
-                  </Card>
+                  </Card></motion.div>
                 </div>
               </div>
             </TabsContent>
             <TabsContent value="hire-pay" className="mt-[58px]">
               <div className="flex lg:flex-row flex-col w-full max-w-[1120px] mx-auto items-center justify-between gap-9 lg:px-0 px-[23px]">
                 {/* LEFT CONTENT */}
+                <motion.div
+                  initial={{ opacity: 0, x: -50 }}      
+                  whileInView={{ opacity: 1, x: 0 }}    
+                  viewport={{ once: true, amount: 0.5 }} 
+                  transition={{ duration: 1 }}        
+                >
                 <div className="flex flex-col w-full max-w-[509px] items-start gap-6">
                   <h3 className="w-full text-[18px] lg:text-[28px] leading-[20.5px] lg:leading-8 font-satoshi font-bold tracking-[0]">
                     Hire & Pay, Without Local Entities
@@ -298,10 +326,18 @@ export const FeaturesHighlightSection = () => {
                       Hire Talent Now
                     </span>
                   </Button>
-                </div>
+                </div></motion.div>
 
                 {/* RIGHT IMAGE CARD */}
+                
                 <div className="relative w-full max-w-[586.1px] lg:h-[461px] h-[300px] lg:rounded-[20px] rounded-[13px]">
+                  <motion.div
+                      initial={{ opacity: 0, y: -50 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true, amount: 0.5 }}
+                      transition={{ duration: 1.5 }}
+                      className="w-full h-full"  
+                    >
                   <Card className="w-full h-full  overflow-hidden">
                     <Image
                       src="/tab-2.svg"
@@ -309,7 +345,7 @@ export const FeaturesHighlightSection = () => {
                       fill
                       className="object-cover lg:rounded-[20px] rounded-[13px]"
                     />
-                  </Card>
+                  </Card></motion.div>
 
                   {/* STAT OVERLAY */}
                   <div className="absolute bottom-6 flex flex-col gap-2 left-6 bg-white rounded-xl shadow-lg lg:px-6 px-[12px] py-3">
@@ -332,6 +368,13 @@ export const FeaturesHighlightSection = () => {
               <div className="flex lg:flex-row flex-col w-full max-w-[1120px] mx-auto items-center justify-between gap-8 px-[23px] lg:px-0">
                 {/* LEFT IMAGE */}
                 <div className="relative w-full max-w-[537.1px] lg:h-[461px] h-[282px]">
+                  <motion.div
+                      initial={{ opacity: 0, y: 50 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true, amount: 0.5 }}
+                      transition={{ duration: 1.5 }}
+                      className="w-full h-full"  
+                    >
                   <Card className="h-full overflow-hidden ">
                     <Image
                       src="/image.png"
@@ -339,10 +382,16 @@ export const FeaturesHighlightSection = () => {
                       fill
                       className="object-contain lg:rounded-[20px] rounded-[13px]"
                     />
-                  </Card>
+                  </Card></motion.div>
                 </div>
 
                 {/* RIGHT CONTENT */}
+                <motion.div
+                  initial={{ opacity: 0, x: 50 }}      
+                  whileInView={{ opacity: 1, x: 0 }}    
+                  viewport={{ once: true, amount: 0.5 }} 
+                  transition={{ duration: 1 }}        
+                >
                 <div className="flex flex-col max-w-[520px] gap-6">
                   <h3 className=" text-[28px] leading-8 font-bold">
                     Payroll & Employer of Record (EOR)
@@ -382,7 +431,7 @@ export const FeaturesHighlightSection = () => {
                       Hire Talent Now
                     </span>
                   </Button>
-                </div>
+                </div></motion.div>
               </div>
             </TabsContent>    
           </Tabs>

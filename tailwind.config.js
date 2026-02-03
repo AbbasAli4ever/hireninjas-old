@@ -91,6 +91,22 @@ module.exports = {
           "0%": { transform: "translateX(0)" },
           "100%": { transform: "translateX(-50%)" },
         },
+        fadeInLeft: {
+          '0%': { opacity: 0, transform: 'translateX(-50px)' },
+          '100%': { opacity: 1, transform: 'translateX(0)' },
+        },
+        fadeInRight: {
+          '0%': { opacity: 0, transform: 'translateX(50px)' },
+          '100%': { opacity: 1, transform: 'translateX(0)' },
+        },
+        fadeInUp: {
+          '0%': { opacity: 0, transform: 'translateY(50px)' },
+          '100%': { opacity: 1, transform: 'translateY(0)' },
+        },
+        fadeInDown: {
+          '0%': { opacity: 0, transform: 'translateY(-50px)' },
+          '100%': { opacity: 1, transform: 'translateY(0)' },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
@@ -98,6 +114,10 @@ module.exports = {
         'marquee-vertical': 'marqueeVertical 8s linear infinite',
         "scroll": 'scroll 40s linear infinite',
         "scroll-reverse": 'scroll 15s linear infinite reverse',
+        fadeInLeft: 'fadeInLeft 1s ease-out forwards',
+        fadeInRight: 'fadeInRight 1s ease-out forwards',
+        fadeInUp: 'fadeInUp 1s ease-out forwards',
+        fadeInDown: 'fadeInDown 1s ease-out forwards',
       },
     },
     container: { center: true, padding: "2rem", screens: { "2xl": "1400px" } },

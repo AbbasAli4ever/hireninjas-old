@@ -77,8 +77,8 @@ export const StatisticsSection = () => {
               onMouseEnter={() => setActiveIndex(index)}
               onClick={() => setActiveIndex(index)}
               className={`relative h-[250px] lg:h-[315px] rounded-2xl overflow-hidden border-0 bg-transparent
-  transition-[flex-basis] duration-500 ease-in-out flex-shrink-0
-  ${activeIndex === index ? "basis-[280px] lg:basis-[420px]" : "basis-[100px] lg:basis-[120px]"}`}
+                transition-[flex-basis] duration-500 ease-in-out flex-shrink-0
+                ${activeIndex === index ? "basis-[280px] lg:basis-[420px]" : "basis-[100px] lg:basis-[120px]"}`}
               style={{
                 background: `linear-gradient(270deg,rgba(0,0,0,0) 53%,rgba(0,0,0,1) 100%),${industry.bgImage} 50% 50% / cover`,
               }}
@@ -88,16 +88,16 @@ export const StatisticsSection = () => {
               <CardContent className="relative w-full h-full p-0">
                 <div
                   className={`
-    absolute
-    transition-all duration-500 ease-in-out
-    [font-family:'Inter_Display-Bold',Helvetica]
-    font-bold text-white text-[18px] lg:text-2xl whitespace-nowrap
+                    absolute
+                    transition-all duration-500 ease-in-out
+                    [font-family:'Inter_Display-Bold',Helvetica]
+                    font-bold text-white text-[18px] lg:text-2xl whitespace-nowrap
 
-    ${activeIndex === index
-                      ? "left-4 lg:left-6 bottom-4 lg:bottom-6 rotate-0"
-                      : `${industry.textPosition} ${industry.rotation}`
-                    }
-  `}
+                    ${activeIndex === index
+                                      ? "left-4 lg:left-6 bottom-4 lg:bottom-6 rotate-0"
+                                      : `${industry.textPosition} ${industry.rotation}`
+                                    }
+                  `}
                 >
                   {industry.title}
                 </div>

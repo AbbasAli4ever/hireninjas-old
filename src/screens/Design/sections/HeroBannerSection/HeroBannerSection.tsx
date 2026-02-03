@@ -1,5 +1,7 @@
+"use client";
 import Image from "next/image";
 import { Card, CardContent } from "@/components/ui/card";
+import { motion } from 'framer-motion';
 
 const featureCards = [
   {
@@ -29,7 +31,7 @@ const featureCards = [
   },
 ];
 
-export const HeroBannerSection = (): JSX.Element => {
+export const HeroBannerSection = ()=> {
   return (
     <section className="relative w-full bg-white py-[50px] lg:py-[100px]">
       <Image
@@ -54,19 +56,34 @@ export const HeroBannerSection = (): JSX.Element => {
         <div className="grid grid-cols-2 lg:grid-cols-12 gap-4 lg:gap-6 w-full">
 
         {/* First image */}
+        <motion.div
+          initial={{ opacity: 0, x: 80 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, amount: 0.5 }}
+          transition={{ duration: 0.8 }}
+          className="col-span-2 lg:col-span-6 lg:block hidden"
+        >
         <Image
           className="col-span-2 lg:col-span-6 h-[200px] lg:h-[299px] rounded-2xl object-cover"
           alt="Team collaboration"
           src="/rectangle-188.png"
           width={540}
           height={299}
-        />
+        /></motion.div>
 
         {/* First two cards */}
         {featureCards.slice(0, 2).map((card, index) => (
+          <motion.div
+            key={card.title}
+            initial={{ opacity: 0, x: 50 }} 
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.8, delay: index * 0.2 }}
+            className="col-span-1 lg:col-span-3 h-[240px] lg:h-[299px]"
+          >
           <Card
             key={index}
-            className="col-span-1 lg:col-span-3 h-[240px] lg:h-[299px] bg-[#ffffff99] rounded-2xl border-none backdrop-blur-[2px] lg:max-w-full max-w-[155.56px]"
+            className="col-span-1 lg:col-span-3 h-[240px] lg:h-[299px] bg-[#ffffff99] rounded-2xl border-none backdrop-blur-[2px] lg:max-w-full"
           >
             <CardContent className="flex flex-col h-full justify-between p-4 lg:p-6">
               <Image
@@ -86,7 +103,7 @@ export const HeroBannerSection = (): JSX.Element => {
                 </p>
               </div>
             </CardContent>
-          </Card>
+          </Card></motion.div>
         ))}
 
         <Image
@@ -99,6 +116,14 @@ export const HeroBannerSection = (): JSX.Element => {
 
         {/* Next two cards */}
         {featureCards.slice(2, 4).map((card, index) => (
+          <motion.div
+            key={card.title}
+            initial={{ opacity: 0, x: -50 }} 
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.8, delay: index * 0.2 }}
+            className="col-span-1 lg:col-span-3 h-[240px] lg:h-[299px]"
+          >
           <Card
             key={index}
             className="col-span-1 lg:col-span-3 h-[240px] lg:h-[299px] bg-[#ffffff99] rounded-2xl border-none backdrop-blur-[2px]"
@@ -121,17 +146,25 @@ export const HeroBannerSection = (): JSX.Element => {
                 </p>
               </div>
             </CardContent>
-          </Card>
+          </Card></motion.div>
         ))}
 
         {/* Second image */}
+
+        <motion.div
+          initial={{ opacity: 0, x: -80 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, amount: 0.5 }}
+          transition={{ duration: 0.8 }}
+          className="col-span-2 lg:col-span-6 lg:block hidden"
+        >
         <Image
           className="col-span-2 lg:col-span-6 h-[200px] lg:h-[299px] rounded-2xl object-cover lg:block hidden"
           alt="Team collaboration"
           src="/rectangle-188-1.png"
           width={540}
           height={299}
-        />
+        /></motion.div>
         </div>
 
       </div>

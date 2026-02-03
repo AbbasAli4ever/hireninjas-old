@@ -4,6 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { CalendarIcon, PhoneIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { motion } from 'framer-motion';
 
 const problems = [
   "Expensive Local Hires",
@@ -25,8 +26,16 @@ const solutions = [
 export const TestimonialsSection = (): JSX.Element => {
   return (
     <section className="flex flex-col lg:flex-row justify-center max-w-[1440px] mx-auto gap-[20px] lg:gap-[23px] px-[24px] lg:px-[40px] pb-[60px] lg:pb-[150px] pt-[40px] lg:pt-[87px]">
+      
+      <motion.div
+        initial={{ opacity: 0, x: -100 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        viewport={{ once: true, amount: 0.5 }}
+        transition={{ duration: 1.5 }}
+        className="w-full lg:max-w-[548px]"
+      >
       <Card className="w-full lg:max-w-[548px] bg-[#FFFFFF] rounded-[20px]">
-      <CardContent className="flex flex-col items-start gap-4 lg:gap-6 p-4 lg:p-6">
+      <CardContent className="flex flex-col items-start gap-4 lg:gap-6 p-4 lg:p-6 lg:!pb-[85px] pb-[65px]">
         <h2 className="[font-family:'Inter_Display-Bold',Helvetica] font-bold text-style text-[18px] lg:text-2xl tracking-[0] leading-[24px] lg:leading-[28.8px]">
           <span className="text-[#170206]">Common </span>
           <span className="text-[#e7000b]">Problems</span>
@@ -54,7 +63,16 @@ export const TestimonialsSection = (): JSX.Element => {
           ))}
         </div>
       </CardContent>
-      </Card>
+      </Card></motion.div>
+
+
+      <motion.div
+        initial={{ opacity: 0, x: 100 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        viewport={{ once: true, amount: 0.5 }}
+        transition={{ duration: 1.5 }}
+        className="w-full lg:max-w-[548px]"
+      >
       <Card className="w-full lg:max-w-[548px] bg-white rounded-[20px]">
       <CardContent className="flex flex-col items-start gap-4 lg:gap-6 p-4 lg:p-6">
         <h2 className="font-inter font-bold text-style text-[18px] lg:text-2xl tracking-[0] leading-[24px] lg:leading-[28.8px] text-[#170206]">
@@ -101,7 +119,7 @@ export const TestimonialsSection = (): JSX.Element => {
           </Button>
         </div>
       </CardContent>
-      </Card>
+      </Card></motion.div>
     </section>
 
   );

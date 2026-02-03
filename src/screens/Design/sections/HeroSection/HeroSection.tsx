@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 
 export const HeroSection = ()=> {
   return (
-    <section id="about" className="flex relative lg:max-w-[1440px] mx-auto h-screen bg-white overflow-hidden z-0 items-center">
+    <section id="about" className="flex relative lg:max-w-[1440px] mx-auto h-screen bg-white overflow-hidden z-0 items-center pt-[60px] lg:pt-0">
         <Image
             src="/Ellipse 7.svg"
             alt=""
@@ -23,7 +23,7 @@ export const HeroSection = ()=> {
             priority
             className="object-contain absolute top-[258px] lg:block hidden"
         />
-        <div className="flex lg:flex-row flex-col relative justify-between items-center lg:ml-[120px] lg:mr-[40px] mx-[24px]">
+        <div className="flex lg:flex-row flex-col relative justify-between items-center lg:ml-[120px] lg:mr-[40px] mx-[24px] animate-fadeInUp">
           <div className="flex flex-col lg:max-w-[532px] items-start gap-6 lg:gap-8 lg:mt-0 w-full lg:w-auto">
             <div className="flex flex-col items-start gap-[16px] lg:gap-4 w-full">
               <Badge className="mt-[10px] inline-flex items-center justify-center gap-2.5 px-[16px] lg:px-[20px] py-[8px] lg:py-[10px] bg-[#f9e4d1] rounded-[555px] border-2 border-solid border-[#e27f2433] hover:bg-[#f9e4d1]">
@@ -75,9 +75,9 @@ export const HeroSection = ()=> {
               </div>
             </div>
           </div>
-          <div className="mt-8 lg:mt-0 w-full lg:w-auto flex justify-center lg:justify-end">
+          <div className="mt-0 lg:mt-0 w-full lg:w-auto flex justify-center lg:justify-end">
             <video
-            className="object-cover w-full max-w-[400px] lg:max-w-[718px] h-auto"
+            className="object-cover w-full max-w-[220px] md:max-w-[500px] lg:max-w-[718px] h-auto"
             autoPlay
             muted
             loop

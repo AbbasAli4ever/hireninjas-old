@@ -93,8 +93,10 @@ export const FooterSection = () => {
               <Link href="/privacy-policy" className="hover:underline cursor-pointer">
                 Privacy Policy
               </Link >
-              <Link href="/terms-and-conditions" >
-              &nbsp;&nbsp;&nbsp;&nbsp;Terms &amp; Conditions</Link>
+              
+              &nbsp;&nbsp;&nbsp;&nbsp;
+              
+              <Link href="/terms-and-conditions" className="hover:underline cursor-pointer" >Terms &amp; Conditions</Link>
             </p>
           </div>
         </div>

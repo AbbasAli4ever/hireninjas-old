@@ -1,9 +1,9 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { motion } from "framer-motion";
 import { CalendarIcon, PhoneIcon } from "lucide-react";
 import Image from "next/image";
+import { motion } from 'framer-motion';
 
 const users = [
   { id: 1, img: "/users/u1.svg" },
@@ -142,24 +142,48 @@ const OrbitCandidates = () => {
 
       {/* Center Content */}
       <div className="relative z-0 text-center max-w-[230px] lg:max-w-md px-4">
+        <motion.div
+          initial={{ opacity: 0, y: 50 }}      
+          whileInView={{ opacity: 1, y: 0 }}    
+          viewport={{ once: true, amount: 0.5 }} 
+          transition={{ duration: 1 }}        
+        >
         <h1 className="text-[18px] lg:text-[36px] text-center font-bold text-gray-900 leading-[18px] lg:leading-[45px]">
           Stop Wasting  Time on <br className="block" />
           Unqualified Candidates 
-        </h1>
+        </h1></motion.div>
 
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}      
+          whileInView={{ opacity: 1, y: 0 }}    
+          viewport={{ once: true, amount: 0.5 }} 
+          transition={{ duration: 1 }}        
+        >
         <p className="mt-2 lg:mt-3 text-center text-gray-600 text-[14px] lg:text-[18px] leading-[14px] lg:leading-normal">
           Start building high-performing teams with Hireninjas.
           Let's build your team the smart way.
-        </p>
+        </p></motion.div>
 
         <div className="mt-4 lg:mt-6 lg:flex flex-col lg:flex-row items-center justify-center gap-2 lg:gap-4 hidden">
+          <motion.div
+          initial={{ opacity: 0, y: 40 }}      
+          whileInView={{ opacity: 1, y: 0 }}    
+          viewport={{ once: true, amount: 0.5 }} 
+          transition={{ duration: 1 }}        
+          >
           <Button onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")} className="w-fit lg:w-auto h-[32px] lg:h-12 px-[15px] lg:px-[26px] py-[7px] lg:py-3.5 bg-[#bf344e] hover:bg-[#D76F83] rounded-lg flex items-center justify-center gap-2">
             <CalendarIcon className="w-[18px] lg:w-5 h-[18px] lg:h-5" />
             <span className="font-medium text-white text-[9px] lg:text-[14px]">
               Hire Talent Now
             </span>
-          </Button>
+          </Button></motion.div>
 
+          <motion.div
+          initial={{ opacity: 0, y: 40 }}      
+          whileInView={{ opacity: 1, y: 0 }}    
+          viewport={{ once: true, amount: 0.5 }} 
+          transition={{ duration: 1 }}        
+          >
           <Button
           onClick={() => window.open("https://wa.me/message/2VBXBTVBF4V7O1", "_blank")}
             variant="outline"
@@ -169,7 +193,7 @@ const OrbitCandidates = () => {
             <span className="font-medium text-[9px] lg:text-[14px]">
               Talk to an Expert
             </span>
-          </Button>
+          </Button></motion.div>
         </div>
       </div>
       
