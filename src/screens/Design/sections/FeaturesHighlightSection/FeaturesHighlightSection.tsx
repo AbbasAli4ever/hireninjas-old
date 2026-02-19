@@ -408,7 +408,7 @@ export const FeaturesHighlightSection = () => {
                   >
                     <Card className="h-full overflow-hidden ">
                       <Image
-                        src="/image.png"
+                        src="/Image.png"
                         alt="Payroll and EOR"
                         fill
                         className="object-contain lg:rounded-[20px] rounded-[13px]"
