@@ -1,5 +1,5 @@
 import * as AccordionPrimitive from "@radix-ui/react-accordion";
-import { ChevronDownIcon } from "lucide-react";
+import { Plus, X } from "lucide-react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 
@@ -25,13 +25,14 @@ const AccordionTrigger = React.forwardRef<
     <AccordionPrimitive.Trigger
       ref={ref}
       className={cn(
-        "flex flex-1 items-center justify-between py-4 text-sm font-medium transition-all hover:underline text-left [&[data-state=open]>svg]:rotate-180",
+        "flex flex-1 items-center justify-between py-4 text-sm font-medium transition-all hover:underline text-left group",
         className,
       )}
       {...props}
     >
       {children}
-      <ChevronDownIcon className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" />
+      <Plus className="h-8 w-8 shrink-0 text-muted-foreground transition-all duration-200 group-data-[state=open]:hidden rounded-full border border-gray-400 bg-white p-1" />
+      <X className="h-8 w-8 shrink-0 transition-all duration-200 hidden group-data-[state=open]:block rounded-full border p-1" />
     </AccordionPrimitive.Trigger>
   </AccordionPrimitive.Header>
 ));

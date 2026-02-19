@@ -59,18 +59,18 @@ export const StatisticsSection = () => {
   return (
     <section className="relative w-full bg-[#fffafb] py-12 lg:py-32 overflow-hidden">
       <div className="container mx-auto max-w-[1221px] px-[24px] lg:px-4">
-        <div className="flex flex-col items-start lg:items-center justify-center gap-2 lg:gap-4 mb-8 lg:mb-12">
+        <div className="flex flex-col items-start  justify-center gap-2 lg:gap-4 mb-8 lg:mb-12">
           <h2 className="text-left lg:text-center [font-family:'Dela_Gothic_One',Helvetica] font-normal text-style text-[28px] lg:text-[40px] tracking-[-0.28px] lg:tracking-[-0.40px] leading-[32px] lg:leading-[44px]">
             Industries We Serve
           </h2>
 
           <p className="text-left lg:text-center opacity-70 [font-family:'Satoshi-Medium',Helvetica] font-medium text-style text-[14px] lg:text-lg tracking-[-0.14px] lg:tracking-[-0.18px] leading-[20px] lg:leading-[22px] max-w-[1121px]">
-            Specialized hiring solutions for digital-first, growth-driven companies.
+            Specialized hiring solutions for digital-first, growth-driven
+            companies.
           </p>
         </div>
 
         <div className="flex items-stretch gap-3 lg:gap-6 overflow-x-auto lg:overflow-hidden pb-4 scrollbar-thin scrollbar-thumb-gray-300 scrollbar-track-transparent">
-
           {industries.map((industry, index) => (
             <Card
               key={index}
@@ -83,8 +83,6 @@ export const StatisticsSection = () => {
                 background: `linear-gradient(270deg,rgba(0,0,0,0) 53%,rgba(0,0,0,1) 100%),${industry.bgImage} 50% 50% / cover`,
               }}
             >
-
-
               <CardContent className="relative w-full h-full p-0">
                 <div
                   className={`
@@ -93,15 +91,15 @@ export const StatisticsSection = () => {
                     [font-family:'Inter_Display-Bold',Helvetica]
                     font-bold text-white text-[18px] lg:text-2xl whitespace-nowrap
 
-                    ${activeIndex === index
-                                      ? "left-4 lg:left-6 bottom-4 lg:bottom-6 rotate-0"
-                                      : `${industry.textPosition} ${industry.rotation}`
-                                    }
+                    ${
+                      activeIndex === index
+                        ? "left-4 lg:left-6 bottom-4 lg:bottom-6 rotate-0"
+                        : `${industry.textPosition} ${industry.rotation}`
+                    }
                   `}
                 >
                   {industry.title}
                 </div>
-
 
                 <Image
                   className="absolute w-full left-0 bottom-[-156px] h-[11px] hidden lg:block"
