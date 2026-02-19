@@ -14,8 +14,8 @@ export const SliderSection = () => {
   return (
     <section className="relative lg:max-w-[1440px] bg-white overflow-hidden z-0 py-[32px] lg:py-[64px] px-[24px] lg:pl-[115px] lg:pr-[40px] mx-auto">
       <div className="flex lg:flex-row flex-col justify-between gap-8 lg:gap-12">
-        <div className="flex flex-col max-w-full lg:max-w-[491px] w-full gap-2">
-          <div className="flex items-center gap-2 flex-wrap lg:flex-nowrap">
+        <div className="flex flex-col justify-center max-w-full lg:max-w-[491px] w-full gap-2">
+          <div className="flex items-center  gap-2 flex-wrap lg:flex-nowrap">
             <span className="font-satoshi font-bold text-style text-[14px] lg:text-2xl leading-[17.6px] lg:leading-[26.4px] whitespace-nowrap">
               Tech companies across
             </span>
