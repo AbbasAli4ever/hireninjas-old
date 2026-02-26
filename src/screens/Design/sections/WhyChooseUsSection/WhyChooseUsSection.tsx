@@ -32,10 +32,10 @@ const statsData = [
   },
   {
     id: 3,
-    value: 1,
+    value: 9,
     prefix: "",
     suffix: "+",
-    start: 0,
+    start: 1,
     label: "Years Of Excellence",
     gradient:
       "bg-[linear-gradient(153deg,rgba(133,34,51,1)_0%,rgba(139,26,46,1)_100%)]",
@@ -47,7 +47,7 @@ const statsData = [
     id: 4,
     value: 1445,
     start: 1000,
-    prefix: "$",
+    prefix: "",
     suffix: "+",
     label: "Successful Placements",
     gradient:
@@ -57,9 +57,9 @@ const statsData = [
   },
   {
     id: 5,
-    value: 1,
+    value: 5,
     prefix: "",
-    start: 0,
+    start: 1,
     suffix: "DAYS",
     label: "Avg. Hiring Time",
     gradient:
@@ -146,6 +146,7 @@ export const WhyChooseUsSection = () => {
                   >
                     <span>{stat.prefix}</span>
                     <NumberFlow
+                   
                       value={animateNumbers ? stat.value : stat.start}
                       format={{ notation: "standard" }}
                       willChange={true}
